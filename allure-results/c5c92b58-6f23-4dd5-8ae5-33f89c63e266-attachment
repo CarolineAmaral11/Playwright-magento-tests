@@ -1,0 +1,153 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic [ref=e5]:
+      - link "Skip to Content" [ref=e6] [cursor=pointer]:
+        - /url: "#contentarea"
+        - generic [ref=e7] [cursor=pointer]: Skip to Content
+      - list [ref=e8]:
+        - listitem
+        - listitem [ref=e9]:
+          - link "Sign In" [ref=e10] [cursor=pointer]:
+            - /url: https://magento2-demo.magebit.com/customer/account/login/referer/aHR0cHM6Ly9tYWdlbnRvMi1kZW1vLm1hZ2ViaXQuY29tL2N1c3RvbWVyL2FjY291bnQvY3JlYXRlLw%2C%2C/
+          - text: or
+        - listitem [ref=e11]:
+          - link "Create an Account" [ref=e12] [cursor=pointer]:
+            - /url: https://magento2-demo.magebit.com/customer/account/create/
+    - generic [ref=e13]:
+      - text: 
+      - link "store logo" [ref=e14] [cursor=pointer]:
+        - /url: https://magento2-demo.magebit.com/
+      - link " My Cart" [ref=e16] [cursor=pointer]:
+        - /url: https://magento2-demo.magebit.com/checkout/cart/
+        - text: 
+        - generic [ref=e17] [cursor=pointer]: My Cart
+      - generic [ref=e20]:
+        - generic [ref=e21]:
+          - generic [ref=e22]:
+            - text: 
+            - generic [ref=e23]: Search
+          - combobox " Search" [ref=e25]
+        - button "Search" [ref=e26] [cursor=pointer]:
+          - text: 
+          - generic [ref=e27] [cursor=pointer]: Search
+      - list:
+        - listitem: ()
+  - navigation [ref=e31]:
+    - list [ref=e32]:
+      - listitem [ref=e33]:
+        - link "What's New" [ref=e34] [cursor=pointer]:
+          - /url: https://magento2-demo.magebit.com/what-is-new.html
+          - generic [ref=e35] [cursor=pointer]: What's New
+      - listitem [ref=e36]:
+        - link "Women" [ref=e37] [cursor=pointer]:
+          - /url: https://magento2-demo.magebit.com/women.html
+          - generic [ref=e38] [cursor=pointer]: Women
+      - listitem [ref=e39]:
+        - link "Men" [ref=e40] [cursor=pointer]:
+          - /url: https://magento2-demo.magebit.com/men.html
+          - generic [ref=e41] [cursor=pointer]: Men
+      - listitem [ref=e42]:
+        - link "Gear" [ref=e43] [cursor=pointer]:
+          - /url: https://magento2-demo.magebit.com/gear.html
+          - generic [ref=e44] [cursor=pointer]: Gear
+      - listitem [ref=e45]:
+        - link "Training" [ref=e46] [cursor=pointer]:
+          - /url: https://magento2-demo.magebit.com/training.html
+          - generic [ref=e47] [cursor=pointer]: Training
+      - listitem [ref=e48]:
+        - link "Sale" [ref=e49] [cursor=pointer]:
+          - /url: https://magento2-demo.magebit.com/sale.html
+          - generic [ref=e50] [cursor=pointer]: Sale
+      - listitem [ref=e51]:
+        - link "Gift Cards" [ref=e52] [cursor=pointer]:
+          - /url: https://magento2-demo.magebit.com/gift-cards.html
+          - generic [ref=e53] [cursor=pointer]: Gift Cards
+      - listitem [ref=e54]:
+        - link "Test Category" [ref=e55] [cursor=pointer]:
+          - /url: https://magento2-demo.magebit.com/test-category.html
+          - generic [ref=e56] [cursor=pointer]: Test Category
+  - main [ref=e57]:
+    - heading "Create New Customer Account" [level=1] [ref=e59]:
+      - generic [ref=e60]: Create New Customer Account
+    - generic:
+      - generic:
+        - alert
+        - alert
+    - generic [ref=e63]:
+      - group "Personal Information" [ref=e64]:
+        - generic [ref=e66]: Personal Information
+        - generic [ref=e67]:
+          - generic [ref=e68]:
+            - generic [ref=e69]: First Name
+            - text: "*"
+          - textbox "First Name*" [ref=e71]: Caroline
+        - generic [ref=e72]:
+          - generic [ref=e73]:
+            - generic [ref=e74]: Last Name
+            - text: "*"
+          - textbox "Last Name*" [ref=e76]: Amaral
+        - generic [ref=e77]:
+          - checkbox "Sign Up for Newsletter" [ref=e78]
+          - generic [ref=e80]: Sign Up for Newsletter
+      - group "Sign-in Information" [ref=e81]:
+        - generic [ref=e83]: Sign-in Information
+        - generic [ref=e84]:
+          - generic [ref=e85]:
+            - generic [ref=e86]: Email
+            - text: "*"
+          - textbox "Email*" [active] [ref=e88]: carol.ciao3e@example.com
+        - generic [ref=e89]:
+          - generic [ref=e90]:
+            - generic [ref=e91]: Password
+            - text: "*"
+          - generic [ref=e92]:
+            - textbox "Password*" [ref=e93]
+            - generic [ref=e95]:
+              - text: "Password Strength:"
+              - generic [ref=e96]: No Password
+        - generic [ref=e97]:
+          - generic [ref=e98]:
+            - generic [ref=e99]: Confirm Password
+            - text: "*"
+          - textbox "Confirm Password *" [ref=e101]
+        - text: "* Required Fields"
+      - button "Create an Account" [ref=e104] [cursor=pointer]:
+        - generic [ref=e105] [cursor=pointer]: Create an Account
+  - contentinfo [ref=e106]:
+    - generic [ref=e107]:
+      - generic [ref=e110]:
+        - generic [ref=e112]:
+          - text: 
+          - generic [ref=e113]:
+            - generic [ref=e114]: "Sign Up for Our Newsletter:"
+            - textbox "Sign Up for Our Newsletter:" [ref=e115]
+        - button "Subscribe" [ref=e117] [cursor=pointer]:
+          - generic [ref=e118] [cursor=pointer]: Subscribe
+      - list [ref=e121]:
+        - listitem [ref=e122]:
+          - link "About us" [ref=e123] [cursor=pointer]:
+            - /url: https://magento2-demo.magebit.com/about-us/
+        - listitem [ref=e124]:
+          - link "Customer Service" [ref=e125] [cursor=pointer]:
+            - /url: https://magento2-demo.magebit.com/customer-service/
+      - list [ref=e126]:
+        - listitem [ref=e127]:
+          - link "Privacy and Cookie Policy" [ref=e128] [cursor=pointer]:
+            - /url: https://magento2-demo.magebit.com/privacy-policy-cookie-restriction-mode/
+        - listitem [ref=e129]:
+          - link "Search Terms" [ref=e130] [cursor=pointer]:
+            - /url: https://magento2-demo.magebit.com/search/term/popular/
+        - listitem [ref=e131]:
+          - link "Orders and Returns" [ref=e132] [cursor=pointer]:
+            - /url: https://magento2-demo.magebit.com/sales/guest/form/
+        - listitem [ref=e133]:
+          - link "Advanced Search" [ref=e134] [cursor=pointer]:
+            - /url: https://magento2-demo.magebit.com/catalogsearch/advanced/
+        - listitem [ref=e135]:
+          - link "Contact Us" [ref=e136] [cursor=pointer]:
+            - /url: https://magento2-demo.magebit.com/contact/
+  - generic [ref=e138]: Copyright © 2013-present Magento, Inc. All rights reserved.
+```

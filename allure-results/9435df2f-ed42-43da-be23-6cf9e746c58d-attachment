@@ -1,0 +1,171 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - paragraph [ref=e4]: This is a demo store to test your test automaiton scripts. No orders will be fulfilled. If you are facing any issue, email us at hello@softwaretestingboard.com.
+  - generic [ref=e5]:
+    - banner [ref=e6]:
+      - generic [ref=e8]:
+        - link "Skip to Content" [ref=e9] [cursor=pointer]:
+          - /url: "#contentarea"
+          - generic [ref=e10] [cursor=pointer]: Skip to Content
+        - list [ref=e11]:
+          - listitem [ref=e12]:
+            - link [ref=e14] [cursor=pointer]:
+              - /url: https://buymeacoffee.com/softwaretestingb
+          - listitem [ref=e15]:
+            - button "Change " [ref=e16] [cursor=pointer]:
+              - button "Change " [ref=e17] [cursor=pointer]:
+                - generic [ref=e18] [cursor=pointer]: Change
+                - text: 
+      - generic [ref=e19]:
+        - text: 
+        - link "store logo" [ref=e20] [cursor=pointer]:
+          - /url: https://magento.softwaretestingboard.com/
+        - generic [ref=e21]:
+          - link " My Cart" [ref=e22] [cursor=pointer]:
+            - /url: https://magento.softwaretestingboard.com/checkout/cart/
+            - text: 
+            - generic [ref=e23] [cursor=pointer]: My Cart
+          - text: 
+        - generic [ref=e26]:
+          - generic [ref=e27]:
+            - generic [ref=e28]:
+              - text: 
+              - generic [ref=e29]: Search
+            - combobox " Search" [ref=e31]
+          - generic:
+            - button "Search" [disabled]:
+              - text: 
+              - generic: Search
+        - list:
+          - listitem: ()
+    - tablist [ref=e33]:
+      - tabpanel [ref=e34]:
+        - navigation [ref=e35]:
+          - menu [ref=e36]:
+            - menuitem "What's New" [ref=e37] [cursor=pointer]:
+              - generic [ref=e38] [cursor=pointer]: What's New
+            - menuitem " Women" [ref=e39] [cursor=pointer]:
+              - generic [ref=e40] [cursor=pointer]: 
+              - generic [ref=e41] [cursor=pointer]: Women
+            - text:  
+            - menuitem " Men" [ref=e42] [cursor=pointer]:
+              - generic [ref=e43] [cursor=pointer]: 
+              - generic [ref=e44] [cursor=pointer]: Men
+            - text:  
+            - menuitem " Gear" [ref=e45] [cursor=pointer]:
+              - generic [ref=e46] [cursor=pointer]: 
+              - generic [ref=e47] [cursor=pointer]: Gear
+            - menuitem " Training" [ref=e48] [cursor=pointer]:
+              - generic [ref=e49] [cursor=pointer]: 
+              - generic [ref=e50] [cursor=pointer]: Training
+            - menuitem "Sale" [ref=e51] [cursor=pointer]:
+              - generic [ref=e52] [cursor=pointer]: Sale
+      - text: 
+    - main [ref=e53]:
+      - alert [ref=e56]:
+        - generic [ref=e58]:  Thank you for registering with Main Website Store.
+      - generic [ref=e59]:
+        - generic [ref=e60]:
+          - heading "My Account" [level=1] [ref=e62]:
+            - generic [ref=e63]: My Account
+          - generic [ref=e64]:
+            - strong [ref=e66]: Account Information
+            - generic [ref=e68]:
+              - strong [ref=e69]:
+                - generic [ref=e70]: Contact Information
+              - paragraph [ref=e72]:
+                - text: Carol QA
+                - text: "caroline.qa.${random}@test.com"
+              - generic [ref=e73]:
+                - link "Edit" [ref=e74] [cursor=pointer]:
+                  - /url: https://magento.softwaretestingboard.com/customer/account/edit/
+                  - generic [ref=e75] [cursor=pointer]: Edit
+                - link "Change Password" [ref=e76] [cursor=pointer]:
+                  - /url: https://magento.softwaretestingboard.com/customer/account/edit/changepass/1/
+          - generic [ref=e77]:
+            - generic [ref=e78]:
+              - strong [ref=e79]: Address Book
+              - link "Manage Addresses" [ref=e80] [cursor=pointer]:
+                - /url: https://magento.softwaretestingboard.com/customer/address/
+                - generic [ref=e81] [cursor=pointer]: Manage Addresses
+            - generic [ref=e82]:
+              - generic [ref=e83]:
+                - strong [ref=e84]:
+                  - generic [ref=e85]: Default Billing Address
+                - generic [ref=e87]: You have not set a default billing address.
+                - link "Edit Address" [ref=e89] [cursor=pointer]:
+                  - /url: https://magento.softwaretestingboard.com/customer/address/edit/
+                  - generic [ref=e90] [cursor=pointer]: Edit Address
+              - generic [ref=e91]:
+                - strong [ref=e92]:
+                  - generic [ref=e93]: Default Shipping Address
+                - generic [ref=e95]: You have not set a default shipping address.
+                - link "Edit Address" [ref=e97] [cursor=pointer]:
+                  - /url: https://magento.softwaretestingboard.com/customer/address/edit/
+                  - generic [ref=e98] [cursor=pointer]: Edit Address
+        - generic [ref=e100]:
+          - strong [ref=e102]: My Account
+          - list [ref=e104]:
+            - listitem [ref=e105]:
+              - strong [ref=e106]: My Account
+            - listitem [ref=e107]:
+              - link "My Orders" [ref=e108] [cursor=pointer]:
+                - /url: https://magento.softwaretestingboard.com/sales/order/history/
+            - listitem [ref=e109]:
+              - link "My Downloadable Products" [ref=e110] [cursor=pointer]:
+                - /url: https://magento.softwaretestingboard.com/downloadable/customer/products/
+            - listitem [ref=e111]:
+              - link "My Wish List" [ref=e112] [cursor=pointer]:
+                - /url: https://magento.softwaretestingboard.com/wishlist/
+            - listitem [ref=e113]
+            - listitem [ref=e115]:
+              - link "Address Book" [ref=e116] [cursor=pointer]:
+                - /url: https://magento.softwaretestingboard.com/customer/address/
+            - listitem [ref=e117]:
+              - link "Account Information" [ref=e118] [cursor=pointer]:
+                - /url: https://magento.softwaretestingboard.com/customer/account/edit/
+            - listitem [ref=e119]:
+              - link "Stored Payment Methods" [ref=e120] [cursor=pointer]:
+                - /url: https://magento.softwaretestingboard.com/vault/cards/listaction/
+            - listitem [ref=e121]
+            - listitem [ref=e123]:
+              - link "My Product Reviews" [ref=e124] [cursor=pointer]:
+                - /url: https://magento.softwaretestingboard.com/review/customer/
+        - generic [ref=e125]:
+          - generic [ref=e126]:
+            - generic [ref=e127]:
+              - heading "Compare Products" [level=2] [ref=e128]
+              - text: ()
+            - generic [ref=e129]: You have no items to compare.
+          - generic [ref=e130]:
+            - heading "My Wish List" [level=2] [ref=e132]
+            - generic [ref=e134]: You have no items in your wish list.
+    - contentinfo [ref=e135]:
+      - generic [ref=e136]:
+        - list [ref=e139]:
+          - listitem [ref=e140]:
+            - link "Notes" [ref=e141] [cursor=pointer]:
+              - /url: https://softwaretestingboard.com/magento-store-notes/?utm_source=magento_store&utm_medium=banner&utm_campaign=notes_promo&utm_id=notes_promotion
+          - listitem [ref=e142]:
+            - link "Practice API Testing using Magento 2" [ref=e143] [cursor=pointer]:
+              - /url: https://softwaretestingboard.com/practice-api-testing-using-magento-2/?utm_source=magento_store&utm_medium=banner&utm_campaign=notes_promo&utm_id=API_Testing_Promo
+          - listitem [ref=e144]:
+            - link "Write for us" [ref=e145] [cursor=pointer]:
+              - /url: https://softwaretestingboard.com/write-for-us/?utm_source=magento_store&utm_medium=banner&utm_campaign=notes_promo&utm_id=write4us
+          - listitem [ref=e146]:
+            - link "Subscribe" [ref=e147] [cursor=pointer]:
+              - /url: https://softwaretestingboard.com/subscribe/?utm_source=magento_store&utm_medium=banner&utm_campaign=notes_promo&utm_id=email_subscribe
+        - list [ref=e148]:
+          - listitem [ref=e149]:
+            - link "Search Terms" [ref=e150] [cursor=pointer]:
+              - /url: https://magento.softwaretestingboard.com/search/term/popular/
+          - listitem [ref=e151]:
+            - link "Privacy and Cookie Policy" [ref=e152] [cursor=pointer]:
+              - /url: https://magento.softwaretestingboard.com/privacy-policy-cookie-restriction-mode/
+          - listitem [ref=e153]:
+            - link "Advanced Search" [ref=e154] [cursor=pointer]:
+              - /url: https://magento.softwaretestingboard.com/catalogsearch/advanced/
+    - generic [ref=e156]: We know you have an assignment to complete. If this site is not functioning as expected, drop us an email. Copyright © 2013-present Magento, Inc. All rights reserved.
+```

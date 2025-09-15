@@ -1,0 +1,142 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - paragraph [ref=e4]: This is a demo store to test your test automaiton scripts. No orders will be fulfilled. If you are facing any issue, email us at hello@softwaretestingboard.com.
+  - generic [ref=e5]:
+    - banner [ref=e6]:
+      - generic [ref=e8]:
+        - link "Skip to Content" [ref=e9] [cursor=pointer]:
+          - /url: "#contentarea"
+          - generic [ref=e10] [cursor=pointer]: Skip to Content
+        - list [ref=e11]:
+          - listitem [ref=e12]:
+            - link [ref=e14] [cursor=pointer]:
+              - /url: https://buymeacoffee.com/softwaretestingb
+          - listitem [ref=e15]:
+            - link "Sign In" [ref=e16] [cursor=pointer]:
+              - /url: https://magento.softwaretestingboard.com/customer/account/login/referer/aHR0cHM6Ly9tYWdlbnRvLnNvZnR3YXJldGVzdGluZ2JvYXJkLmNvbS9jdXN0b21lci9hY2NvdW50L2NyZWF0ZS8%2C/
+            - text: or
+          - listitem [ref=e17]:
+            - link "Create an Account" [ref=e18] [cursor=pointer]:
+              - /url: https://magento.softwaretestingboard.com/customer/account/create/
+      - generic [ref=e19]:
+        - text: 
+        - link "store logo" [ref=e20] [cursor=pointer]:
+          - /url: https://magento.softwaretestingboard.com/
+        - generic [ref=e21]:
+          - link " My Cart" [ref=e22] [cursor=pointer]:
+            - /url: https://magento.softwaretestingboard.com/checkout/cart/
+            - text: 
+            - generic [ref=e23] [cursor=pointer]: My Cart
+          - text: 
+        - generic [ref=e26]:
+          - generic [ref=e27]:
+            - generic [ref=e28]:
+              - text: 
+              - generic [ref=e29]: Search
+            - combobox " Search" [ref=e31]
+          - generic:
+            - button "Search" [disabled]:
+              - text: 
+              - generic: Search
+        - list:
+          - listitem: ()
+    - tablist [ref=e33]:
+      - tabpanel [ref=e34]:
+        - navigation [ref=e35]:
+          - menu [ref=e36]:
+            - menuitem "What's New" [ref=e37] [cursor=pointer]:
+              - generic [ref=e38] [cursor=pointer]: What's New
+            - menuitem " Women" [ref=e39] [cursor=pointer]:
+              - generic [ref=e40] [cursor=pointer]: 
+              - generic [ref=e41] [cursor=pointer]: Women
+            - text:  
+            - menuitem " Men" [ref=e42] [cursor=pointer]:
+              - generic [ref=e43] [cursor=pointer]: 
+              - generic [ref=e44] [cursor=pointer]: Men
+            - text:  
+            - menuitem " Gear" [ref=e45] [cursor=pointer]:
+              - generic [ref=e46] [cursor=pointer]: 
+              - generic [ref=e47] [cursor=pointer]: Gear
+            - menuitem " Training" [ref=e48] [cursor=pointer]:
+              - generic [ref=e49] [cursor=pointer]: 
+              - generic [ref=e50] [cursor=pointer]: Training
+            - menuitem "Sale" [ref=e51] [cursor=pointer]:
+              - generic [ref=e52] [cursor=pointer]: Sale
+    - main [ref=e53]:
+      - heading "Create New Customer Account" [level=1] [ref=e55]:
+        - generic [ref=e56]: Create New Customer Account
+      - alert [ref=e59]:
+        - generic [ref=e61]:
+          - text:  There is already an account with this email address. If you are sure that it is your email address,
+          - link "click here" [ref=e62] [cursor=pointer]:
+            - /url: https://magento.softwaretestingboard.com/customer/account/forgotpassword/
+          - text: to get your password and access your account.
+      - generic [ref=e65]:
+        - group "Personal Information" [ref=e66]:
+          - generic [ref=e68]: Personal Information
+          - generic [ref=e69]:
+            - generic [ref=e70]:
+              - generic [ref=e71]: First Name
+              - text: "*"
+            - textbox "First Name*" [ref=e73]: Carol
+          - generic [ref=e74]:
+            - generic [ref=e75]:
+              - generic [ref=e76]: Last Name
+              - text: "*"
+            - textbox "Last Name*" [ref=e78]: QA
+        - group "Sign-in Information" [ref=e79]:
+          - generic [ref=e81]: Sign-in Information
+          - generic [ref=e82]:
+            - generic [ref=e83]:
+              - generic [ref=e84]: Email
+              - text: "*"
+            - textbox "Email*" [ref=e86]: "carol.qa.${random}@test.com"
+          - generic [ref=e87]:
+            - generic [ref=e88]:
+              - generic [ref=e89]: Password
+              - text: "*"
+            - generic [ref=e90]:
+              - textbox "Password*" [ref=e91]
+              - generic [ref=e93]:
+                - text: "Password Strength:"
+                - generic [ref=e94]: No Password
+          - generic [ref=e95]:
+            - generic [ref=e96]:
+              - generic [ref=e97]: Confirm Password
+              - text: "*"
+            - textbox "Confirm Password*" [ref=e99]
+          - text: "* Required Fields"
+        - button "Create an Account" [ref=e102] [cursor=pointer]:
+          - generic [ref=e103] [cursor=pointer]: Create an Account
+    - contentinfo [ref=e104]:
+      - generic [ref=e105]:
+        - list [ref=e108]:
+          - listitem [ref=e109]:
+            - link "Notes" [ref=e110] [cursor=pointer]:
+              - /url: https://softwaretestingboard.com/magento-store-notes/?utm_source=magento_store&utm_medium=banner&utm_campaign=notes_promo&utm_id=notes_promotion
+          - listitem [ref=e111]:
+            - link "Practice API Testing using Magento 2" [ref=e112] [cursor=pointer]:
+              - /url: https://softwaretestingboard.com/practice-api-testing-using-magento-2/?utm_source=magento_store&utm_medium=banner&utm_campaign=notes_promo&utm_id=API_Testing_Promo
+          - listitem [ref=e113]:
+            - link "Write for us" [ref=e114] [cursor=pointer]:
+              - /url: https://softwaretestingboard.com/write-for-us/?utm_source=magento_store&utm_medium=banner&utm_campaign=notes_promo&utm_id=write4us
+          - listitem [ref=e115]:
+            - link "Subscribe" [ref=e116] [cursor=pointer]:
+              - /url: https://softwaretestingboard.com/subscribe/?utm_source=magento_store&utm_medium=banner&utm_campaign=notes_promo&utm_id=email_subscribe
+        - list [ref=e117]:
+          - listitem [ref=e118]:
+            - link "Search Terms" [ref=e119] [cursor=pointer]:
+              - /url: https://magento.softwaretestingboard.com/search/term/popular/
+          - listitem [ref=e120]:
+            - link "Privacy and Cookie Policy" [ref=e121] [cursor=pointer]:
+              - /url: https://magento.softwaretestingboard.com/privacy-policy-cookie-restriction-mode/
+          - listitem [ref=e122]:
+            - link "Advanced Search" [ref=e123] [cursor=pointer]:
+              - /url: https://magento.softwaretestingboard.com/catalogsearch/advanced/
+          - listitem [ref=e124]:
+            - link "Orders and Returns" [ref=e125] [cursor=pointer]:
+              - /url: https://magento.softwaretestingboard.com/sales/guest/form/
+    - generic [ref=e127]: We know you have an assignment to complete. If this site is not functioning as expected, drop us an email. Copyright © 2013-present Magento, Inc. All rights reserved.
+```

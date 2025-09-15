@@ -1,0 +1,342 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - paragraph [ref=e4]: This is a demo store to test your test automaiton scripts. No orders will be fulfilled. If you are facing any issue, email us at hello@softwaretestingboard.com.
+  - generic [ref=e5]:
+    - banner [ref=e6]:
+      - generic [ref=e8]:
+        - link "Skip to Content" [ref=e9] [cursor=pointer]:
+          - /url: "#contentarea"
+          - generic [ref=e10] [cursor=pointer]: Skip to Content
+        - list [ref=e11]:
+          - listitem [ref=e12]:
+            - link [ref=e14] [cursor=pointer]:
+              - /url: https://buymeacoffee.com/softwaretestingb
+          - listitem [ref=e15]:
+            - link "Sign In" [ref=e16] [cursor=pointer]:
+              - /url: https://magento.softwaretestingboard.com/customer/account/login/referer/aHR0cHM6Ly9tYWdlbnRvLnNvZnR3YXJldGVzdGluZ2JvYXJkLmNvbS8%2C/
+            - text: or
+          - listitem [ref=e17]:
+            - link "Create an Account" [ref=e18] [cursor=pointer]:
+              - /url: https://magento.softwaretestingboard.com/customer/account/create/
+      - generic [ref=e19]:
+        - text: 
+        - link "store logo" [ref=e20] [cursor=pointer]:
+          - /url: https://magento.softwaretestingboard.com/
+        - generic [ref=e21]:
+          - link " My Cart" [ref=e22] [cursor=pointer]:
+            - /url: https://magento.softwaretestingboard.com/checkout/cart/
+            - text: 
+            - generic [ref=e23] [cursor=pointer]: My Cart
+          - text: 
+        - generic [ref=e26]:
+          - generic [ref=e27]:
+            - generic [ref=e28]:
+              - text: 
+              - generic [ref=e29]: Search
+            - combobox " Search" [ref=e31]
+          - generic:
+            - button "Search" [disabled]:
+              - text: 
+              - generic: Search
+        - list:
+          - listitem: ()
+    - tablist [ref=e33]:
+      - tabpanel [ref=e34]:
+        - navigation [ref=e35]:
+          - menu [ref=e36]:
+            - menuitem "What's New" [ref=e37] [cursor=pointer]:
+              - generic [ref=e38] [cursor=pointer]: What's New
+            - menuitem " Women" [ref=e39] [cursor=pointer]:
+              - generic [ref=e40] [cursor=pointer]: 
+              - generic [ref=e41] [cursor=pointer]: Women
+            - text:  
+            - menuitem " Men" [ref=e42] [cursor=pointer]:
+              - generic [ref=e43] [cursor=pointer]: 
+              - generic [ref=e44] [cursor=pointer]: Men
+            - text:  
+            - menuitem " Gear" [ref=e45] [cursor=pointer]:
+              - generic [ref=e46] [cursor=pointer]: 
+              - generic [ref=e47] [cursor=pointer]: Gear
+            - menuitem " Training" [ref=e48] [cursor=pointer]:
+              - generic [ref=e49] [cursor=pointer]: 
+              - generic [ref=e50] [cursor=pointer]: Training
+            - menuitem "Sale" [ref=e51] [cursor=pointer]:
+              - generic [ref=e52] [cursor=pointer]: Sale
+    - main [ref=e53]:
+      - heading "Home Page" [level=1] [ref=e55]:
+        - generic [ref=e56]: Home Page
+      - generic [ref=e59]:
+        - link "New Luma Yoga Collection Get fit and look fab in new seasonal styles Shop New Yoga" [ref=e61] [cursor=pointer]:
+          - /url: https://magento.softwaretestingboard.com/collections/yoga-new.html
+          - generic [ref=e62] [cursor=pointer]:
+            - generic [ref=e63] [cursor=pointer]: New Luma Yoga Collection
+            - strong [ref=e64] [cursor=pointer]: Get fit and look fab in new seasonal styles
+            - generic [ref=e65] [cursor=pointer]: Shop New Yoga
+        - generic [ref=e66]:
+          - heading "Hot Sellers" [level=2] [ref=e67]
+          - paragraph [ref=e68]: "Here is what`s trending on Luma right now"
+        - paragraph
+        - list [ref=e72]:
+          - listitem [ref=e73]:
+            - generic [ref=e74]:
+              - link "Radiant Tee" [ref=e75] [cursor=pointer]:
+                - /url: https://magento.softwaretestingboard.com/radiant-tee.html
+                - img "Radiant Tee" [ref=e78] [cursor=pointer]
+              - generic [ref=e79]:
+                - strong [ref=e80]:
+                  - link "Radiant Tee" [ref=e81] [cursor=pointer]:
+                    - /url: https://magento.softwaretestingboard.com/radiant-tee.html
+                - generic [ref=e82]:
+                  - generic [ref=e83]:
+                    - generic [ref=e85]: "Rating:"
+                    - generic "60%" [ref=e86]:
+                      - text: 
+                      - generic [ref=e87]:
+                        - text: 
+                        - generic [ref=e88]: 60%
+                  - link "3 Reviews" [ref=e90] [cursor=pointer]:
+                    - /url: https://magento.softwaretestingboard.com/radiant-tee.html#reviews
+                    - text: "3"
+                    - generic [ref=e91] [cursor=pointer]: Reviews
+                - generic [ref=e94]:
+                  - generic [ref=e95]: As low as
+                  - generic [ref=e97]: $22.00
+                - generic [ref=e98]:
+                  - listbox "Size" [ref=e100]:
+                    - option "XS" [ref=e101] [cursor=pointer]
+                    - option "S" [ref=e102] [cursor=pointer]
+                    - option "M" [ref=e103] [cursor=pointer]
+                    - option "L" [ref=e104] [cursor=pointer]
+                    - option "XL" [ref=e105] [cursor=pointer]
+                  - listbox "Color" [ref=e107]:
+                    - option "Blue" [ref=e108] [cursor=pointer]
+                    - option "Orange" [ref=e109] [cursor=pointer]
+                    - option "Purple" [ref=e110] [cursor=pointer]
+                - generic [ref=e112]:
+                  - button "Add to Cart" [ref=e115] [cursor=pointer]:
+                    - generic [ref=e116] [cursor=pointer]: Add to Cart
+                  - generic [ref=e117]:
+                    - link " Add to Wish List" [ref=e118] [cursor=pointer]:
+                      - /url: "#"
+                      - text: 
+                      - generic [ref=e119] [cursor=pointer]: Add to Wish List
+                    - link " Add to Compare" [ref=e120] [cursor=pointer]:
+                      - /url: "#"
+                      - text: 
+                      - generic [ref=e121] [cursor=pointer]: Add to Compare
+          - listitem [ref=e122]:
+            - generic [ref=e123]:
+              - link "Breathe-Easy Tank" [ref=e124] [cursor=pointer]:
+                - /url: https://magento.softwaretestingboard.com/breathe-easy-tank.html
+                - img "Breathe-Easy Tank" [ref=e127] [cursor=pointer]
+              - generic [ref=e128]:
+                - strong [ref=e129]:
+                  - link "Breathe-Easy Tank" [ref=e130] [cursor=pointer]:
+                    - /url: https://magento.softwaretestingboard.com/breathe-easy-tank.html
+                - generic [ref=e131]:
+                  - generic [ref=e132]:
+                    - generic [ref=e134]: "Rating:"
+                    - generic "70%" [ref=e135]:
+                      - text: 
+                      - generic [ref=e136]:
+                        - text: 
+                        - generic [ref=e137]: 70%
+                  - link "2 Reviews" [ref=e139] [cursor=pointer]:
+                    - /url: https://magento.softwaretestingboard.com/breathe-easy-tank.html#reviews
+                    - text: "2"
+                    - generic [ref=e140] [cursor=pointer]: Reviews
+                - generic [ref=e143]:
+                  - generic [ref=e144]: As low as
+                  - generic [ref=e146]: $34.00
+                - generic [ref=e147]:
+                  - listbox "Size" [ref=e149]:
+                    - option "XS" [ref=e150] [cursor=pointer]
+                    - option "S" [ref=e151] [cursor=pointer]
+                    - option "M" [ref=e152] [cursor=pointer]
+                    - option "L" [ref=e153] [cursor=pointer]
+                    - option "XL" [ref=e154] [cursor=pointer]
+                  - listbox "Color" [ref=e156]:
+                    - option "Purple" [ref=e157] [cursor=pointer]
+                    - option "White" [ref=e158] [cursor=pointer]
+                    - option "Yellow" [ref=e159] [cursor=pointer]
+                - generic [ref=e161]:
+                  - button "Add to Cart" [ref=e164] [cursor=pointer]:
+                    - generic [ref=e165] [cursor=pointer]: Add to Cart
+                  - generic [ref=e166]:
+                    - link " Add to Wish List" [ref=e167] [cursor=pointer]:
+                      - /url: "#"
+                      - text: 
+                      - generic [ref=e168] [cursor=pointer]: Add to Wish List
+                    - link " Add to Compare" [ref=e169] [cursor=pointer]:
+                      - /url: "#"
+                      - text: 
+                      - generic [ref=e170] [cursor=pointer]: Add to Compare
+          - listitem [ref=e171]:
+            - generic [ref=e172]:
+              - link "Argus All-Weather Tank" [ref=e173] [cursor=pointer]:
+                - /url: https://magento.softwaretestingboard.com/argus-all-weather-tank.html
+                - img "Argus All-Weather Tank" [ref=e176] [cursor=pointer]
+              - generic [ref=e177]:
+                - strong [ref=e178]:
+                  - link "Argus All-Weather Tank" [ref=e179] [cursor=pointer]:
+                    - /url: https://magento.softwaretestingboard.com/argus-all-weather-tank.html
+                - generic [ref=e182]:
+                  - generic [ref=e183]: As low as
+                  - generic [ref=e185]: $22.00
+                - generic [ref=e186]:
+                  - listbox "Size" [ref=e188]:
+                    - option "XS" [ref=e189] [cursor=pointer]
+                    - option "S" [ref=e190] [cursor=pointer]
+                    - option "M" [ref=e191] [cursor=pointer]
+                    - option "L" [ref=e192] [cursor=pointer]
+                    - option "XL" [ref=e193] [cursor=pointer]
+                  - listbox "Color" [ref=e195]:
+                    - option "Gray" [ref=e196] [cursor=pointer]
+                - generic [ref=e198]:
+                  - button "Add to Cart" [ref=e201] [cursor=pointer]:
+                    - generic [ref=e202] [cursor=pointer]: Add to Cart
+                  - generic [ref=e203]:
+                    - link " Add to Wish List" [ref=e204] [cursor=pointer]:
+                      - /url: "#"
+                      - text: 
+                      - generic [ref=e205] [cursor=pointer]: Add to Wish List
+                    - link " Add to Compare" [ref=e206] [cursor=pointer]:
+                      - /url: "#"
+                      - text: 
+                      - generic [ref=e207] [cursor=pointer]: Add to Compare
+          - listitem [ref=e208]:
+            - generic [ref=e209]:
+              - link "Hero Hoodie" [ref=e210] [cursor=pointer]:
+                - /url: https://magento.softwaretestingboard.com/hero-hoodie.html
+                - img "Hero Hoodie" [ref=e213] [cursor=pointer]
+              - generic [ref=e214]:
+                - strong [ref=e215]:
+                  - link "Hero Hoodie" [ref=e216] [cursor=pointer]:
+                    - /url: https://magento.softwaretestingboard.com/hero-hoodie.html
+                - generic [ref=e219]:
+                  - generic [ref=e220]: As low as
+                  - generic [ref=e222]: $54.00
+                - generic [ref=e223]:
+                  - listbox "Size" [ref=e225]:
+                    - option "XS" [ref=e226] [cursor=pointer]
+                    - option "S" [ref=e227] [cursor=pointer]
+                    - option "M" [ref=e228] [cursor=pointer]
+                    - option "L" [ref=e229] [cursor=pointer]
+                    - option "XL" [ref=e230] [cursor=pointer]
+                  - listbox "Color" [ref=e232]:
+                    - option "Black" [ref=e233] [cursor=pointer]
+                    - option "Gray" [ref=e234] [cursor=pointer]
+                    - option "Green" [ref=e235] [cursor=pointer]
+                - generic [ref=e237]:
+                  - button "Add to Cart" [ref=e240] [cursor=pointer]:
+                    - generic [ref=e241] [cursor=pointer]: Add to Cart
+                  - generic [ref=e242]:
+                    - link " Add to Wish List" [ref=e243] [cursor=pointer]:
+                      - /url: "#"
+                      - text: 
+                      - generic [ref=e244] [cursor=pointer]: Add to Wish List
+                    - link " Add to Compare" [ref=e245] [cursor=pointer]:
+                      - /url: "#"
+                      - text: 
+                      - generic [ref=e246] [cursor=pointer]: Add to Compare
+          - listitem [ref=e247]:
+            - generic [ref=e248]:
+              - link "Fusion Backpack" [ref=e249] [cursor=pointer]:
+                - /url: https://magento.softwaretestingboard.com/fusion-backpack.html
+                - img "Fusion Backpack" [ref=e252] [cursor=pointer]
+              - generic [ref=e253]:
+                - strong [ref=e254]:
+                  - link "Fusion Backpack" [ref=e255] [cursor=pointer]:
+                    - /url: https://magento.softwaretestingboard.com/fusion-backpack.html
+                - generic [ref=e256]:
+                  - generic [ref=e257]:
+                    - generic [ref=e259]: "Rating:"
+                    - generic "67%" [ref=e260]:
+                      - text: 
+                      - generic [ref=e261]:
+                        - text: 
+                        - generic [ref=e262]: 67%
+                  - link "3 Reviews" [ref=e264] [cursor=pointer]:
+                    - /url: https://magento.softwaretestingboard.com/fusion-backpack.html#reviews
+                    - text: "3"
+                    - generic [ref=e265] [cursor=pointer]: Reviews
+                - generic [ref=e269]: $59.00
+                - generic [ref=e271]:
+                  - button "Add to Cart" [ref=e274] [cursor=pointer]:
+                    - generic [ref=e275] [cursor=pointer]: Add to Cart
+                  - generic [ref=e276]:
+                    - link " Add to Wish List" [ref=e277] [cursor=pointer]:
+                      - /url: "#"
+                      - text: 
+                      - generic [ref=e278] [cursor=pointer]: Add to Wish List
+                    - link " Add to Compare" [ref=e279] [cursor=pointer]:
+                      - /url: "#"
+                      - text: 
+                      - generic [ref=e280] [cursor=pointer]: Add to Compare
+          - listitem [ref=e281]:
+            - generic [ref=e282]:
+              - link "Push It Messenger Bag" [ref=e283] [cursor=pointer]:
+                - /url: https://magento.softwaretestingboard.com/push-it-messenger-bag.html
+                - img "Push It Messenger Bag" [ref=e286] [cursor=pointer]
+              - generic [ref=e287]:
+                - strong [ref=e288]:
+                  - link "Push It Messenger Bag" [ref=e289] [cursor=pointer]:
+                    - /url: https://magento.softwaretestingboard.com/push-it-messenger-bag.html
+                - generic [ref=e290]:
+                  - generic [ref=e291]:
+                    - generic [ref=e293]: "Rating:"
+                    - generic "67%" [ref=e294]:
+                      - text: 
+                      - generic [ref=e295]:
+                        - text: 
+                        - generic [ref=e296]: 67%
+                  - link "3 Reviews" [ref=e298] [cursor=pointer]:
+                    - /url: https://magento.softwaretestingboard.com/push-it-messenger-bag.html#reviews
+                    - text: "3"
+                    - generic [ref=e299] [cursor=pointer]: Reviews
+                - generic [ref=e303]: $45.00
+                - generic [ref=e305]:
+                  - button "Add to Cart" [ref=e308] [cursor=pointer]:
+                    - generic [ref=e309] [cursor=pointer]: Add to Cart
+                  - generic [ref=e310]:
+                    - link " Add to Wish List" [ref=e311] [cursor=pointer]:
+                      - /url: "#"
+                      - text: 
+                      - generic [ref=e312] [cursor=pointer]: Add to Wish List
+                    - link " Add to Compare" [ref=e313] [cursor=pointer]:
+                      - /url: "#"
+                      - text: 
+                      - generic [ref=e314] [cursor=pointer]: Add to Compare
+        - paragraph
+    - contentinfo [ref=e315]:
+      - generic [ref=e316]:
+        - list [ref=e319]:
+          - listitem [ref=e320]:
+            - link "Notes" [ref=e321] [cursor=pointer]:
+              - /url: https://softwaretestingboard.com/magento-store-notes/?utm_source=magento_store&utm_medium=banner&utm_campaign=notes_promo&utm_id=notes_promotion
+          - listitem [ref=e322]:
+            - link "Practice API Testing using Magento 2" [ref=e323] [cursor=pointer]:
+              - /url: https://softwaretestingboard.com/practice-api-testing-using-magento-2/?utm_source=magento_store&utm_medium=banner&utm_campaign=notes_promo&utm_id=API_Testing_Promo
+          - listitem [ref=e324]:
+            - link "Write for us" [ref=e325] [cursor=pointer]:
+              - /url: https://softwaretestingboard.com/write-for-us/?utm_source=magento_store&utm_medium=banner&utm_campaign=notes_promo&utm_id=write4us
+          - listitem [ref=e326]:
+            - link "Subscribe" [ref=e327] [cursor=pointer]:
+              - /url: https://softwaretestingboard.com/subscribe/?utm_source=magento_store&utm_medium=banner&utm_campaign=notes_promo&utm_id=email_subscribe
+        - list [ref=e328]:
+          - listitem [ref=e329]:
+            - link "Search Terms" [ref=e330] [cursor=pointer]:
+              - /url: https://magento.softwaretestingboard.com/search/term/popular/
+          - listitem [ref=e331]:
+            - link "Privacy and Cookie Policy" [ref=e332] [cursor=pointer]:
+              - /url: https://magento.softwaretestingboard.com/privacy-policy-cookie-restriction-mode/
+          - listitem [ref=e333]:
+            - link "Advanced Search" [ref=e334] [cursor=pointer]:
+              - /url: https://magento.softwaretestingboard.com/catalogsearch/advanced/
+          - listitem [ref=e335]:
+            - link "Orders and Returns" [ref=e336] [cursor=pointer]:
+              - /url: https://magento.softwaretestingboard.com/sales/guest/form/
+    - generic [ref=e338]: We know you have an assignment to complete. If this site is not functioning as expected, drop us an email. Copyright © 2013-present Magento, Inc. All rights reserved.
+```

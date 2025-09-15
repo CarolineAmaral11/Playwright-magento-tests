@@ -1,0 +1,397 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - paragraph [ref=e4]: This is a demo store to test your test automaiton scripts. No orders will be fulfilled. If you are facing any issue, email us at hello@softwaretestingboard.com.
+  - generic [ref=e5]:
+    - banner [ref=e6]:
+      - generic [ref=e8]:
+        - link "Skip to Content" [ref=e9] [cursor=pointer]:
+          - /url: "#contentarea"
+          - generic [ref=e10] [cursor=pointer]: Skip to Content
+        - list [ref=e11]:
+          - listitem [ref=e12]:
+            - link [ref=e14] [cursor=pointer]:
+              - /url: https://buymeacoffee.com/softwaretestingb
+          - listitem [ref=e15]:
+            - link "Sign In" [ref=e16] [cursor=pointer]:
+              - /url: https://magento.softwaretestingboard.com/customer/account/login/referer/aHR0cHM6Ly9tYWdlbnRvLnNvZnR3YXJldGVzdGluZ2JvYXJkLmNvbS9yYWRpYW50LXRlZS5odG1s/
+            - text: or
+          - listitem [ref=e17]:
+            - link "Create an Account" [ref=e18] [cursor=pointer]:
+              - /url: https://magento.softwaretestingboard.com/customer/account/create/
+      - generic [ref=e19]:
+        - text: 
+        - link "store logo" [ref=e20] [cursor=pointer]:
+          - /url: https://magento.softwaretestingboard.com/
+        - generic [ref=e21]:
+          - link " My Cart" [ref=e22] [cursor=pointer]:
+            - /url: https://magento.softwaretestingboard.com/checkout/cart/
+            - text: 
+            - generic [ref=e23] [cursor=pointer]: My Cart
+          - dialog:
+            - generic [ref=e26]:
+              - button " Close" [active] [ref=e27] [cursor=pointer]:
+                - text: 
+                - generic [ref=e28] [cursor=pointer]: Close
+              - strong [ref=e29]: You have no items in your shopping cart.
+        - generic [ref=e32]:
+          - generic [ref=e33]:
+            - generic [ref=e34]:
+              - text: 
+              - generic [ref=e35]: Search
+            - combobox " Search" [ref=e37]
+          - generic:
+            - button "Search" [disabled]:
+              - text: 
+              - generic: Search
+        - list:
+          - listitem: ()
+    - tablist [ref=e39]:
+      - tabpanel [ref=e40]:
+        - navigation [ref=e41]:
+          - menu [ref=e42]:
+            - menuitem "What's New" [ref=e43] [cursor=pointer]:
+              - generic [ref=e44] [cursor=pointer]: What's New
+            - menuitem " Women" [ref=e45] [cursor=pointer]:
+              - generic [ref=e46] [cursor=pointer]: 
+              - generic [ref=e47] [cursor=pointer]: Women
+            - text:  
+            - menuitem " Men" [ref=e48] [cursor=pointer]:
+              - generic [ref=e49] [cursor=pointer]: 
+              - generic [ref=e50] [cursor=pointer]: Men
+            - text:  
+            - menuitem " Gear" [ref=e51] [cursor=pointer]:
+              - generic [ref=e52] [cursor=pointer]: 
+              - generic [ref=e53] [cursor=pointer]: Gear
+            - menuitem " Training" [ref=e54] [cursor=pointer]:
+              - generic [ref=e55] [cursor=pointer]: 
+              - generic [ref=e56] [cursor=pointer]: Training
+            - menuitem "Sale" [ref=e57] [cursor=pointer]:
+              - generic [ref=e58] [cursor=pointer]: Sale
+    - list [ref=e60]:
+      - listitem [ref=e61]:
+        - link "Home" [ref=e62] [cursor=pointer]:
+          - /url: https://magento.softwaretestingboard.com/
+        - text: 
+      - listitem [ref=e63]:
+        - strong [ref=e64]: Radiant Tee
+    - main [ref=e65]:
+      - generic [ref=e67]:
+        - generic [ref=e68]:
+          - heading "Radiant Tee" [level=1] [ref=e70]:
+            - generic [ref=e71]: Radiant Tee
+          - generic [ref=e72]:
+            - generic [ref=e73]:
+              - generic [ref=e75]: "Rating:"
+              - generic "60%" [ref=e76]:
+                - text: 
+                - generic [ref=e77]:
+                  - text: 
+                  - generic [ref=e78]:
+                    - generic [ref=e79]: "60"
+                    - text: "% of"
+                    - generic [ref=e80]: "100"
+            - generic [ref=e81]:
+              - link "3 Reviews" [ref=e82] [cursor=pointer]:
+                - /url: https://magento.softwaretestingboard.com/radiant-tee.html#reviews
+                - generic [ref=e83] [cursor=pointer]: "3"
+                - generic [ref=e84] [cursor=pointer]: Reviews
+              - link "Add Your Review" [ref=e85] [cursor=pointer]:
+                - /url: https://magento.softwaretestingboard.com/radiant-tee.html#review-form
+          - generic [ref=e86]:
+            - generic [ref=e89]:
+              - generic [ref=e90]: As low as
+              - generic [ref=e92]: $22.00
+            - generic [ref=e93]:
+              - generic [ref=e95]: In stock
+              - generic [ref=e96]:
+                - strong [ref=e97]: "SKU#:"
+                - generic [ref=e98]: WS12
+          - generic [ref=e100]:
+            - generic [ref=e103]:
+              - generic [ref=e104]:
+                - generic [ref=e105]: Size
+                - listbox "Size" [ref=e107]:
+                  - option "XS" [ref=e108] [cursor=pointer]
+                  - option "S" [ref=e109] [cursor=pointer]
+                  - option "M" [ref=e110] [cursor=pointer]
+                  - option "L" [ref=e111] [cursor=pointer]
+                  - option "XL" [ref=e112] [cursor=pointer]
+                - generic [ref=e113]: This is a required field.
+              - generic [ref=e114]:
+                - generic [ref=e115]: Color
+                - listbox "Color" [ref=e117]:
+                  - option "Blue" [ref=e118] [cursor=pointer]
+                  - option "Orange" [ref=e119] [cursor=pointer]
+                  - option "Purple" [ref=e120] [cursor=pointer]
+                - generic [ref=e121]: This is a required field.
+            - generic [ref=e124]:
+              - generic [ref=e125]:
+                - generic [ref=e127]: Qty
+                - spinbutton "Qty" [ref=e129]: "1"
+              - button "Add to Cart" [ref=e131] [cursor=pointer]:
+                - generic [ref=e132] [cursor=pointer]: Add to Cart
+          - generic [ref=e134]:
+            - link " Add to Wish List" [ref=e135] [cursor=pointer]:
+              - /url: "#"
+              - text: 
+              - generic [ref=e136] [cursor=pointer]: Add to Wish List
+            - link " Add to Compare" [ref=e137] [cursor=pointer]:
+              - /url: "#"
+              - text: 
+              - generic [ref=e138] [cursor=pointer]: Add to Compare
+        - generic [ref=e139]:
+          - link "Skip to the end of the images gallery" [ref=e140] [cursor=pointer]:
+            - /url: "#gallery-next-area"
+            - generic [ref=e141] [cursor=pointer]: Skip to the end of the images gallery
+          - generic [ref=e144]:
+            - generic [ref=e145]:
+              - button "Previous"
+              - generic [ref=e146]:
+                - img "Radiant Tee" [ref=e148]
+                - img [ref=e150]
+              - button "Next" [ref=e151] [cursor=pointer]
+            - generic [ref=e154]:
+              - button "Previous"
+              - generic [ref=e155]:
+                - button "Radiant Tee" [ref=e157]:
+                  - img "Radiant Tee" [ref=e159]
+                - button "Radiant Tee" [ref=e160]:
+                  - img "Radiant Tee" [ref=e162]
+              - button "Next"
+          - link "Skip to the beginning of the images gallery" [ref=e163] [cursor=pointer]:
+            - /url: "#gallery-prev-area"
+            - generic [ref=e164] [cursor=pointer]: Skip to the beginning of the images gallery
+        - generic [ref=e165]:
+          - tablist [ref=e166]:
+            - tab "Details" [expanded] [ref=e167]:
+              - link "Details" [ref=e168] [cursor=pointer]:
+                - /url: "#description"
+            - tabpanel "Details" [ref=e169]:
+              - generic [ref=e171]:
+                - paragraph [ref=e172]:
+                  - text: So light and comfy, you'll love the Radiant Tee's organic fabric, feel, performance and style. You may never want to stop moving in this
+                  - link "shirt" [ref=e173] [cursor=pointer]:
+                    - /url: "#"
+                    - img [ref=e174] [cursor=pointer]
+                    - generic [ref=e176] [cursor=pointer]: shirt
+                  - text: .
+                - paragraph [ref=e177]:
+                  - text: • Salmon soft scoop neck tee.
+                  - text: • Athletic, semi-form fit.
+                  - text: • Flat seams prevent chafing.
+                  - text: • 67% Organic Cotton / 28% Hemp / 5% Spandex.
+            - tab "More Information" [ref=e178]:
+              - link "More Information" [ref=e179] [cursor=pointer]:
+                - /url: "#additional"
+            - tab "Reviews (3)" [ref=e180]:
+              - link "Reviews (3)" [ref=e181] [cursor=pointer]:
+                - /url: "#reviews"
+                - text: Reviews
+                - generic [ref=e182] [cursor=pointer]: (3)
+            - text: "*       * * *"
+          - generic:
+            - insertion:
+              - generic:
+                - iframe
+        - generic [ref=e183]:
+          - heading "We found other products you might like!" [level=2] [ref=e185]
+          - generic "We found other products you might like!" [ref=e186]:
+            - list [ref=e188]:
+              - listitem [ref=e189]:
+                - generic [ref=e190]:
+                  - link "Gwyn Endurance Tee" [ref=e191] [cursor=pointer]:
+                    - /url: https://magento.softwaretestingboard.com/gwyn-endurance-tee.html
+                    - img "Gwyn Endurance Tee" [ref=e194] [cursor=pointer]
+                  - generic [ref=e195]:
+                    - strong [ref=e196]:
+                      - link "Gwyn Endurance Tee" [ref=e197] [cursor=pointer]:
+                        - /url: https://magento.softwaretestingboard.com/gwyn-endurance-tee.html
+                    - generic [ref=e200]:
+                      - generic [ref=e201]: As low as
+                      - generic [ref=e203]: $24.00
+              - listitem [ref=e204]:
+                - generic [ref=e205]:
+                  - link "Gabrielle Micro Sleeve Top" [ref=e206] [cursor=pointer]:
+                    - /url: https://magento.softwaretestingboard.com/gabrielle-micro-sleeve-top.html
+                    - img "Gabrielle Micro Sleeve Top" [ref=e209] [cursor=pointer]
+                  - generic [ref=e210]:
+                    - strong [ref=e211]:
+                      - link "Gabrielle Micro Sleeve Top" [ref=e212] [cursor=pointer]:
+                        - /url: https://magento.softwaretestingboard.com/gabrielle-micro-sleeve-top.html
+                    - generic [ref=e215]:
+                      - generic [ref=e216]: As low as
+                      - generic [ref=e218]: $28.00
+              - listitem [ref=e219]:
+                - generic [ref=e220]:
+                  - link "Iris Workout Top" [ref=e221] [cursor=pointer]:
+                    - /url: https://magento.softwaretestingboard.com/iris-workout-top.html
+                    - img "Iris Workout Top" [ref=e224] [cursor=pointer]
+                  - generic [ref=e225]:
+                    - strong [ref=e226]:
+                      - link "Iris Workout Top" [ref=e227] [cursor=pointer]:
+                        - /url: https://magento.softwaretestingboard.com/iris-workout-top.html
+                    - generic [ref=e230]:
+                      - generic [ref=e231]: As low as
+                      - generic [ref=e233]: $29.00
+              - listitem [ref=e234]:
+                - generic [ref=e235]:
+                  - link "Layla Tee" [ref=e236] [cursor=pointer]:
+                    - /url: https://magento.softwaretestingboard.com/layla-tee.html
+                    - img "Layla Tee" [ref=e239] [cursor=pointer]
+                  - generic [ref=e240]:
+                    - strong [ref=e241]:
+                      - link "Layla Tee" [ref=e242] [cursor=pointer]:
+                        - /url: https://magento.softwaretestingboard.com/layla-tee.html
+                    - generic [ref=e245]:
+                      - generic [ref=e246]: As low as
+                      - generic [ref=e248]: $29.00
+              - listitem [ref=e249]:
+                - generic [ref=e250]:
+                  - link "Desiree Fitness Tee" [ref=e251] [cursor=pointer]:
+                    - /url: https://magento.softwaretestingboard.com/desiree-fitness-tee.html
+                    - img "Desiree Fitness Tee" [ref=e254] [cursor=pointer]
+                  - generic [ref=e255]:
+                    - strong [ref=e256]:
+                      - link "Desiree Fitness Tee" [ref=e257] [cursor=pointer]:
+                        - /url: https://magento.softwaretestingboard.com/desiree-fitness-tee.html
+                    - generic [ref=e260]:
+                      - generic [ref=e261]: As low as
+                      - generic [ref=e263]: $24.00
+              - listitem [ref=e264]:
+                - generic [ref=e265]:
+                  - link "Elisa EverCool™ Tee" [ref=e266] [cursor=pointer]:
+                    - /url: https://magento.softwaretestingboard.com/elisa-evercool-trade-tee.html
+                    - img "Elisa EverCool™ Tee" [ref=e269] [cursor=pointer]
+                  - generic [ref=e270]:
+                    - strong [ref=e271]:
+                      - link "Elisa EverCool™ Tee" [ref=e272] [cursor=pointer]:
+                        - /url: https://magento.softwaretestingboard.com/elisa-evercool-trade-tee.html
+                    - generic [ref=e275]:
+                      - generic [ref=e276]: As low as
+                      - generic [ref=e278]: $29.00
+              - listitem [ref=e279]:
+                - generic [ref=e280]:
+                  - link "Juliana Short-Sleeve Tee" [ref=e281] [cursor=pointer]:
+                    - /url: https://magento.softwaretestingboard.com/juliana-short-sleeve-tee.html
+                    - img "Juliana Short-Sleeve Tee" [ref=e284] [cursor=pointer]
+                  - generic [ref=e285]:
+                    - strong [ref=e286]:
+                      - link "Juliana Short-Sleeve Tee" [ref=e287] [cursor=pointer]:
+                        - /url: https://magento.softwaretestingboard.com/juliana-short-sleeve-tee.html
+                    - generic [ref=e290]:
+                      - generic [ref=e291]: As low as
+                      - generic [ref=e293]: $42.00
+              - listitem [ref=e294]:
+                - generic [ref=e295]:
+                  - link "Minerva LumaTech™ V-Tee" [ref=e296] [cursor=pointer]:
+                    - /url: https://magento.softwaretestingboard.com/minerva-lumatech-trade-v-tee.html
+                    - img "Minerva LumaTech™ V-Tee" [ref=e299] [cursor=pointer]
+                  - generic [ref=e300]:
+                    - strong [ref=e301]:
+                      - link "Minerva LumaTech™ V-Tee" [ref=e302] [cursor=pointer]:
+                        - /url: https://magento.softwaretestingboard.com/minerva-lumatech-trade-v-tee.html
+                    - generic [ref=e305]:
+                      - generic [ref=e306]: As low as
+                      - generic [ref=e308]: $32.00
+              - listitem [ref=e309]:
+                - generic [ref=e310]:
+                  - link "Tiffany Fitness Tee" [ref=e311] [cursor=pointer]:
+                    - /url: https://magento.softwaretestingboard.com/tiffany-fitness-tee.html
+                    - img "Tiffany Fitness Tee" [ref=e314] [cursor=pointer]
+                  - generic [ref=e315]:
+                    - strong [ref=e316]:
+                      - link "Tiffany Fitness Tee" [ref=e317] [cursor=pointer]:
+                        - /url: https://magento.softwaretestingboard.com/tiffany-fitness-tee.html
+                    - generic [ref=e320]:
+                      - generic [ref=e321]: As low as
+                      - generic [ref=e323]: $28.00
+              - listitem [ref=e324]:
+                - generic [ref=e325]:
+                  - link "Karissa V-Neck Tee" [ref=e326] [cursor=pointer]:
+                    - /url: https://magento.softwaretestingboard.com/karissa-v-neck-tee.html
+                    - img "Karissa V-Neck Tee" [ref=e329] [cursor=pointer]
+                  - generic [ref=e330]:
+                    - strong [ref=e331]:
+                      - link "Karissa V-Neck Tee" [ref=e332] [cursor=pointer]:
+                        - /url: https://magento.softwaretestingboard.com/karissa-v-neck-tee.html
+                    - generic [ref=e335]:
+                      - generic [ref=e336]: As low as
+                      - generic [ref=e338]: $32.00
+              - listitem [ref=e339]:
+                - generic [ref=e340]:
+                  - link "Diva Gym Tee" [ref=e341] [cursor=pointer]:
+                    - /url: https://magento.softwaretestingboard.com/diva-gym-tee.html
+                    - img "Diva Gym Tee" [ref=e344] [cursor=pointer]
+                  - generic [ref=e345]:
+                    - strong [ref=e346]:
+                      - link "Diva Gym Tee" [ref=e347] [cursor=pointer]:
+                        - /url: https://magento.softwaretestingboard.com/diva-gym-tee.html
+                    - generic [ref=e350]:
+                      - generic [ref=e351]: As low as
+                      - generic [ref=e353]: $32.00
+            - generic:
+              - insertion:
+                - generic:
+                  - iframe
+    - contentinfo [ref=e354]:
+      - generic [ref=e355]:
+        - list [ref=e358]:
+          - listitem [ref=e359]:
+            - link "Notes" [ref=e360] [cursor=pointer]:
+              - /url: https://softwaretestingboard.com/magento-store-notes/?utm_source=magento_store&utm_medium=banner&utm_campaign=notes_promo&utm_id=notes_promotion
+          - listitem [ref=e361]:
+            - link "Practice API Testing using Magento 2" [ref=e362] [cursor=pointer]:
+              - /url: https://softwaretestingboard.com/practice-api-testing-using-magento-2/?utm_source=magento_store&utm_medium=banner&utm_campaign=notes_promo&utm_id=API_Testing_Promo
+          - listitem [ref=e363]:
+            - link "Write for us" [ref=e364] [cursor=pointer]:
+              - /url: https://softwaretestingboard.com/write-for-us/?utm_source=magento_store&utm_medium=banner&utm_campaign=notes_promo&utm_id=write4us
+          - listitem [ref=e365]:
+            - link "Subscribe" [ref=e366] [cursor=pointer]:
+              - /url: https://softwaretestingboard.com/subscribe/?utm_source=magento_store&utm_medium=banner&utm_campaign=notes_promo&utm_id=email_subscribe
+        - list [ref=e367]:
+          - listitem [ref=e368]:
+            - link "Search Terms" [ref=e369] [cursor=pointer]:
+              - /url: https://magento.softwaretestingboard.com/search/term/popular/
+          - listitem [ref=e370]:
+            - link "Privacy and Cookie Policy" [ref=e371] [cursor=pointer]:
+              - /url: https://magento.softwaretestingboard.com/privacy-policy-cookie-restriction-mode/
+          - listitem [ref=e372]:
+            - link "Advanced Search" [ref=e373] [cursor=pointer]:
+              - /url: https://magento.softwaretestingboard.com/catalogsearch/advanced/
+          - listitem [ref=e374]:
+            - link "Orders and Returns" [ref=e375] [cursor=pointer]:
+              - /url: https://magento.softwaretestingboard.com/sales/guest/form/
+    - generic [ref=e376]:
+      - generic [ref=e377]:
+        - text: We know you have an assignment to complete. If this site is not functioning as expected, drop us an email. Copyright © 2013-present
+        - link "Magento" [ref=e378] [cursor=pointer]:
+          - /url: "#"
+          - img [ref=e379] [cursor=pointer]
+          - generic [ref=e381] [cursor=pointer]: Magento
+        - text: ", Inc. All rights reserved."
+      - link "Magento 2 software" [ref=e382] [cursor=pointer]:
+        - img [ref=e384] [cursor=pointer]
+        - generic [ref=e386] [cursor=pointer]: Magento 2 software
+  - insertion [ref=e387]:
+    - iframe [ref=e390]:
+      - generic [active] [ref=f1e1]:
+        - generic [ref=f1e6]:
+          - generic [ref=f1e7]:
+            - link "Easy Custom Logo Gift Boxes" [ref=f1e9] [cursor=pointer]:
+              - /url: https://googleads.g.doubleclick.net/aclk?nis=4&sa=l&ai=CcAfsOjTDaMrpEqjchuMP5vu2-AXXtM2pgQGGheyGsxHb2R4QASDV66ykAWDN6OuArAOgAaTzv9ECyAEBqQIpwifur9qCPqgDAcgDywSqBIYCT9DprgqiXzmiQKDUGXzu4Zld5Rejaj9G8qoEPSwRIaBt4ZCO9LnbKovCWfgcUl2luWa4lmizuX-H545jGubgrMOXdcEGBc9R9tB-Ewko59un6wVJlg6qNud2_WuIgqfd9pEVolV6mUUAUxIHJyFKCn6YI2kAoTs6Nn5jxDQrpcJfV9XlHmupTYKKOwJLR8jsjHYdrhNTnxx46nrHEfX2iWM_Ag3Z4KHNKzhMRfMoe8NdipaHR4TVLuvVAm4f2wJJD9mVVv_3zEOpG91DvTCOCV2IVtJ0pFlldygAkmaisTmVd9_m2SU6rlpIHJTWc9k9z_gMQDKQroEAJ5wOQ5RkHi2zWc8W08AEm-r57bIEiAWuyv_iS4AHxIzArgGoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB8qpsQKoB-ulsQKoB-qxsQKoB5m1sQKoB763sQKoB_jCsQKoB_vCsQLYBwHSCCkIgGEQARifATICigI6DYBAgMCAgICAqIACqANIvf3BOljYzbqdydGPA7EJgI44DWWmUdGACgGYCwHICwHaDBAKChCg3YbruY3Q40USAgEDqg0CQlLIDQHqDRMIw8rNncnRjwMVKK5hBh3mvQ1f8A0CiA4J2BMDiBQD0BUByhYCCgD4FgGAFwGyFwIYAboXAjgBshgJEgKTThgBIgEA0BgBwhkCCAE&ae=1&ase=2&gclid=EAIaIQobChMIyu66ncnRjwMVKK5hBh3mvQ1fEAEYASAAEgJsvfD_BwE&num=1&cid=CAQSvwEA2abssySOd2KyamLr11gH3KrFSZ2iJp_B2hw2MLWMniQVjIuY7q7hNLTlNnPDOf3kpPKLfoI0bk9s3tlkP__yVWHRjXXVAV0SFqA3j0TPXMQJdvbSK5CiGvvH4H6cipQnqb0ywzY2MGNmHpMEMUdCK-4WM1DBEbDPAlLM7_a3Sc3YbEa8z9C49pmiI5D3tnIA_O-FB8jBG4bsHZL8Ic_EzQQusO7C65AI96dcYnAr5ZxF4KVuFmysw5yvYkGWghgB&sig=AOD64_22SEku5OS93WzyvWt9QxDU3qs75g&client=ca-pub-7399332034053978&rf=1&nb=0&adurl=https://www.geotobox.com/product-category/magnetic-gift-boxes/%3Fgad_source%3D5%26gad_campaignid%3D20340270382%26gclid%3DEAIaIQobChMIyu66ncnRjwMVKK5hBh3mvQ1fEAEYASAAEgJsvfD_BwE
+            - link "Buy gift box with fast shipping service, 2 days delivery for the fastest shipping option. Geotobox" [ref=f1e11] [cursor=pointer]:
+              - /url: https://googleads.g.doubleclick.net/aclk?nis=4&sa=l&ai=CcAfsOjTDaMrpEqjchuMP5vu2-AXXtM2pgQGGheyGsxHb2R4QASDV66ykAWDN6OuArAOgAaTzv9ECyAEBqQIpwifur9qCPqgDAcgDywSqBIYCT9DprgqiXzmiQKDUGXzu4Zld5Rejaj9G8qoEPSwRIaBt4ZCO9LnbKovCWfgcUl2luWa4lmizuX-H545jGubgrMOXdcEGBc9R9tB-Ewko59un6wVJlg6qNud2_WuIgqfd9pEVolV6mUUAUxIHJyFKCn6YI2kAoTs6Nn5jxDQrpcJfV9XlHmupTYKKOwJLR8jsjHYdrhNTnxx46nrHEfX2iWM_Ag3Z4KHNKzhMRfMoe8NdipaHR4TVLuvVAm4f2wJJD9mVVv_3zEOpG91DvTCOCV2IVtJ0pFlldygAkmaisTmVd9_m2SU6rlpIHJTWc9k9z_gMQDKQroEAJ5wOQ5RkHi2zWc8W08AEm-r57bIEiAWuyv_iS4AHxIzArgGoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB8qpsQKoB-ulsQKoB-qxsQKoB5m1sQKoB763sQKoB_jCsQKoB_vCsQLYBwHSCCkIgGEQARifATICigI6DYBAgMCAgICAqIACqANIvf3BOljYzbqdydGPA7EJgI44DWWmUdGACgGYCwHICwHaDBAKChCg3YbruY3Q40USAgEDqg0CQlLIDQHqDRMIw8rNncnRjwMVKK5hBh3mvQ1f8A0CiA4J2BMDiBQD0BUByhYCCgD4FgGAFwGyFwIYAboXAjgBshgJEgKTThgBIgEA0BgBwhkCCAE&ae=1&ase=2&gclid=EAIaIQobChMIyu66ncnRjwMVKK5hBh3mvQ1fEAEYASAAEgJsvfD_BwE&num=1&cid=CAQSvwEA2abssySOd2KyamLr11gH3KrFSZ2iJp_B2hw2MLWMniQVjIuY7q7hNLTlNnPDOf3kpPKLfoI0bk9s3tlkP__yVWHRjXXVAV0SFqA3j0TPXMQJdvbSK5CiGvvH4H6cipQnqb0ywzY2MGNmHpMEMUdCK-4WM1DBEbDPAlLM7_a3Sc3YbEa8z9C49pmiI5D3tnIA_O-FB8jBG4bsHZL8Ic_EzQQusO7C65AI96dcYnAr5ZxF4KVuFmysw5yvYkGWghgB&sig=AOD64_22SEku5OS93WzyvWt9QxDU3qs75g&client=ca-pub-7399332034053978&rf=1&nb=7&adurl=https://www.geotobox.com/product-category/magnetic-gift-boxes/%3Fgad_source%3D5%26gad_campaignid%3D20340270382%26gclid%3DEAIaIQobChMIyu66ncnRjwMVKK5hBh3mvQ1fEAEYASAAEgJsvfD_BwE
+              - text: Buy gift box with fast shipping service, 2 days delivery for the fastest shipping option.
+              - text: Geotobox
+          - link "Visit Site" [ref=f1e14] [cursor=pointer]:
+            - /url: https://googleads.g.doubleclick.net/aclk?nis=4&sa=l&ai=CcAfsOjTDaMrpEqjchuMP5vu2-AXXtM2pgQGGheyGsxHb2R4QASDV66ykAWDN6OuArAOgAaTzv9ECyAEBqQIpwifur9qCPqgDAcgDywSqBIYCT9DprgqiXzmiQKDUGXzu4Zld5Rejaj9G8qoEPSwRIaBt4ZCO9LnbKovCWfgcUl2luWa4lmizuX-H545jGubgrMOXdcEGBc9R9tB-Ewko59un6wVJlg6qNud2_WuIgqfd9pEVolV6mUUAUxIHJyFKCn6YI2kAoTs6Nn5jxDQrpcJfV9XlHmupTYKKOwJLR8jsjHYdrhNTnxx46nrHEfX2iWM_Ag3Z4KHNKzhMRfMoe8NdipaHR4TVLuvVAm4f2wJJD9mVVv_3zEOpG91DvTCOCV2IVtJ0pFlldygAkmaisTmVd9_m2SU6rlpIHJTWc9k9z_gMQDKQroEAJ5wOQ5RkHi2zWc8W08AEm-r57bIEiAWuyv_iS4AHxIzArgGoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB8qpsQKoB-ulsQKoB-qxsQKoB5m1sQKoB763sQKoB_jCsQKoB_vCsQLYBwHSCCkIgGEQARifATICigI6DYBAgMCAgICAqIACqANIvf3BOljYzbqdydGPA7EJgI44DWWmUdGACgGYCwHICwHaDBAKChCg3YbruY3Q40USAgEDqg0CQlLIDQHqDRMIw8rNncnRjwMVKK5hBh3mvQ1f8A0CiA4J2BMDiBQD0BUByhYCCgD4FgGAFwGyFwIYAboXAjgBshgJEgKTThgBIgEA0BgBwhkCCAE&ae=1&ase=2&gclid=EAIaIQobChMIyu66ncnRjwMVKK5hBh3mvQ1fEAEYASAAEgJsvfD_BwE&num=1&cid=CAQSvwEA2abssySOd2KyamLr11gH3KrFSZ2iJp_B2hw2MLWMniQVjIuY7q7hNLTlNnPDOf3kpPKLfoI0bk9s3tlkP__yVWHRjXXVAV0SFqA3j0TPXMQJdvbSK5CiGvvH4H6cipQnqb0ywzY2MGNmHpMEMUdCK-4WM1DBEbDPAlLM7_a3Sc3YbEa8z9C49pmiI5D3tnIA_O-FB8jBG4bsHZL8Ic_EzQQusO7C65AI96dcYnAr5ZxF4KVuFmysw5yvYkGWghgB&sig=AOD64_22SEku5OS93WzyvWt9QxDU3qs75g&client=ca-pub-7399332034053978&rf=1&nb=8&adurl=https://www.geotobox.com/product-category/magnetic-gift-boxes/%3Fgad_source%3D5%26gad_campaignid%3D20340270382%26gclid%3DEAIaIQobChMIyu66ncnRjwMVKK5hBh3mvQ1fEAEYASAAEgJsvfD_BwE
+            - generic [ref=f1e17] [cursor=pointer]:
+              - generic [ref=f1e19] [cursor=pointer]: Visit Site
+              - img [ref=f1e20] [cursor=pointer]
+        - img [ref=f1e25] [cursor=pointer]
+        - button [ref=f1e27] [cursor=pointer]:
+          - img [ref=f1e28] [cursor=pointer]
+        - iframe
+```

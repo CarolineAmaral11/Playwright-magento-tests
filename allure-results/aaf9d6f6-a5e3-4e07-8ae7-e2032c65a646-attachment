@@ -1,0 +1,381 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic [ref=e5]:
+      - link "Skip to Content" [ref=e6] [cursor=pointer]:
+        - /url: "#contentarea"
+        - generic [ref=e7] [cursor=pointer]: Skip to Content
+      - list [ref=e8]:
+        - listitem [ref=e9]:
+          - generic [ref=e10]: Default welcome msg!
+        - listitem [ref=e11]:
+          - link "Sign In" [ref=e12] [cursor=pointer]:
+            - /url: https://magento2-demo.magebit.com/customer/account/login/referer/aHR0cHM6Ly9tYWdlbnRvMi1kZW1vLm1hZ2ViaXQuY29tL3JhZGlhbnQtdGVlLmh0bWw%2C/
+          - text: or
+        - listitem [ref=e13]:
+          - link "Create an Account" [ref=e14] [cursor=pointer]:
+            - /url: https://magento2-demo.magebit.com/customer/account/create/
+    - generic [ref=e15]:
+      - text: 
+      - link "store logo" [ref=e16] [cursor=pointer]:
+        - /url: https://magento2-demo.magebit.com/
+      - generic [ref=e17]:
+        - link " My Cart" [ref=e18] [cursor=pointer]:
+          - /url: https://magento2-demo.magebit.com/checkout/cart/
+          - text: 
+          - generic [ref=e19] [cursor=pointer]: My Cart
+        - text: 
+      - generic [ref=e22]:
+        - generic [ref=e23]:
+          - generic [ref=e24]:
+            - text: 
+            - generic [ref=e25]: Search
+          - combobox " Search" [ref=e27]
+        - generic:
+          - button "Search" [disabled]:
+            - text: 
+            - generic: Search
+      - list:
+        - listitem: ()
+  - generic:
+    - tablist:
+      - tabpanel
+  - list [ref=e29]:
+    - listitem [ref=e30]:
+      - link "Home" [ref=e31] [cursor=pointer]:
+        - /url: https://magento2-demo.magebit.com/
+      - text: 
+    - listitem [ref=e32]:
+      - strong [ref=e33]: Radiant Tee
+  - main [ref=e34]:
+    - generic [ref=e36]:
+      - generic [ref=e37]:
+        - heading "Radiant Tee" [level=1] [ref=e39]:
+          - generic [ref=e40]: Radiant Tee
+        - generic [ref=e41]:
+          - generic [ref=e42]:
+            - generic [ref=e44]: "Rating:"
+            - generic "60%" [ref=e45]:
+              - text: 
+              - generic [ref=e46]:
+                - text: 
+                - generic [ref=e47]:
+                  - generic [ref=e48]: "60"
+                  - text: "% of"
+                  - generic [ref=e49]: "100"
+          - generic [ref=e50]:
+            - link "3 Reviews" [ref=e51] [cursor=pointer]:
+              - /url: https://magento2-demo.magebit.com/radiant-tee.html#reviews
+              - generic [ref=e52] [cursor=pointer]: "3"
+              - generic [ref=e53] [cursor=pointer]: Reviews
+            - link "Add Your Review" [ref=e54] [cursor=pointer]:
+              - /url: https://magento2-demo.magebit.com/radiant-tee.html#review-form
+        - generic [ref=e55]:
+          - generic [ref=e58]:
+            - generic [ref=e59]: As low as
+            - generic [ref=e61]: $22.00
+          - generic [ref=e62]:
+            - generic [ref=e64]: In stock
+            - generic [ref=e65]:
+              - strong [ref=e66]: "SKU#:"
+              - generic [ref=e67]: WS12
+        - generic [ref=e69]:
+          - generic [ref=e72]:
+            - generic [ref=e73]:
+              - generic [ref=e74]: Size
+              - listbox "Size" [active] [ref=e76]:
+                - option "XS" [ref=e77] [cursor=pointer]
+                - option "S" [ref=e78] [cursor=pointer]
+                - option "M" [ref=e79] [cursor=pointer]
+                - option "L" [ref=e80] [cursor=pointer]
+                - option "XL" [ref=e81] [cursor=pointer]
+              - generic [ref=e82]: This is a required field.
+            - generic [ref=e83]:
+              - generic [ref=e84]: Color
+              - listbox "Color" [ref=e86]:
+                - option "Blue" [ref=e87] [cursor=pointer]
+                - option "Orange" [ref=e88] [cursor=pointer]
+                - option "Purple" [ref=e89] [cursor=pointer]
+              - generic [ref=e90]: This is a required field.
+          - generic [ref=e93]:
+            - generic [ref=e94]:
+              - generic [ref=e96]: Qty
+              - spinbutton "Qty" [ref=e98]: "1"
+            - button "Add to Cart" [ref=e100] [cursor=pointer]:
+              - generic [ref=e101] [cursor=pointer]: Add to Cart
+        - generic [ref=e103]:
+          - link " Add to Wish List" [ref=e104] [cursor=pointer]:
+            - /url: "#"
+            - text: 
+            - generic [ref=e105] [cursor=pointer]: Add to Wish List
+          - link " Add to Compare" [ref=e106] [cursor=pointer]:
+            - /url: "#"
+            - text: 
+            - generic [ref=e107] [cursor=pointer]: Add to Compare
+      - generic [ref=e108]:
+        - link "Skip to the end of the images gallery" [ref=e109] [cursor=pointer]:
+          - /url: "#gallery-next-area"
+          - generic [ref=e110] [cursor=pointer]: Skip to the end of the images gallery
+        - generic [ref=e113]:
+          - generic [ref=e114]:
+            - button "Previous"
+            - generic [ref=e115]:
+              - img "Radiant Tee" [ref=e117]
+              - img [ref=e119]
+            - button "Next" [ref=e120] [cursor=pointer]
+          - generic [ref=e123]:
+            - button "Previous"
+            - generic [ref=e124]:
+              - button "Radiant Tee" [ref=e126]:
+                - img "Radiant Tee" [ref=e128]
+              - button "Radiant Tee" [ref=e129]:
+                - img "Radiant Tee" [ref=e131]
+            - button "Next"
+        - link "Skip to the beginning of the images gallery" [ref=e132] [cursor=pointer]:
+          - /url: "#gallery-prev-area"
+          - generic [ref=e133] [cursor=pointer]: Skip to the beginning of the images gallery
+      - tablist [ref=e135]:
+        - tab "Details" [expanded] [ref=e136]:
+          - link "Details" [ref=e137] [cursor=pointer]:
+            - /url: "#description"
+        - tabpanel "Details" [ref=e138]:
+          - generic [ref=e140]:
+            - paragraph [ref=e141]: So light and comfy, you'll love the Radiant Tee's organic fabric, feel, performance and style. You may never want to stop moving in this shirt.
+            - paragraph [ref=e142]:
+              - text: • Salmon soft scoop neck tee.
+              - text: • Athletic, semi-form fit.
+              - text: • Flat seams prevent chafing.
+              - text: • 67% Organic Cotton / 28% Hemp / 5% Spandex.
+        - tab "More Information" [ref=e143]:
+          - link "More Information" [ref=e144] [cursor=pointer]:
+            - /url: "#additional"
+        - tab "Reviews (3)" [ref=e145]:
+          - link "Reviews (3)" [ref=e146] [cursor=pointer]:
+            - /url: "#reviews"
+            - text: Reviews
+            - generic [ref=e147] [cursor=pointer]: (3)
+        - text: "*       * * *"
+      - generic [ref=e148]:
+        - heading "Related Products" [level=2] [ref=e150]
+        - generic "Related Products" [ref=e151]:
+          - generic [ref=e152]:
+            - text: Check items to add to the cart or
+            - button "select all" [ref=e153] [cursor=pointer]:
+              - generic [ref=e154] [cursor=pointer]: select all
+          - list [ref=e156]:
+            - listitem [ref=e157]:
+              - generic [ref=e158]:
+                - link "Affirm Water Bottle" [ref=e159] [cursor=pointer]:
+                  - /url: https://magento2-demo.magebit.com/affirm-water-bottle.html
+                  - img "Affirm Water Bottle" [ref=e162] [cursor=pointer]
+                - generic [ref=e163]:
+                  - strong [ref=e164]:
+                    - link "Affirm Water Bottle" [ref=e165] [cursor=pointer]:
+                      - /url: https://magento2-demo.magebit.com/affirm-water-bottle.html
+                  - generic [ref=e169]: $7.00
+                  - generic [ref=e170]:
+                    - checkbox "Add to Cart" [ref=e171]
+                    - generic [ref=e173]: Add to Cart
+                  - generic [ref=e175]:
+                    - button "Add to Wish List" [ref=e176] [cursor=pointer]:
+                      - text: 
+                      - generic [ref=e177] [cursor=pointer]: Add to Wish List
+                    - button "Add to Compare" [ref=e178] [cursor=pointer]:
+                      - text: 
+                      - generic [ref=e179] [cursor=pointer]: Add to Compare
+            - listitem [ref=e180]:
+              - generic [ref=e181]:
+                - link "Zing Jump Rope" [ref=e182] [cursor=pointer]:
+                  - /url: https://magento2-demo.magebit.com/zing-jump-rope.html
+                  - img "Zing Jump Rope" [ref=e185] [cursor=pointer]
+                - generic [ref=e186]:
+                  - strong [ref=e187]:
+                    - link "Zing Jump Rope" [ref=e188] [cursor=pointer]:
+                      - /url: https://magento2-demo.magebit.com/zing-jump-rope.html
+                  - generic [ref=e192]: $12.00
+                  - generic [ref=e193]:
+                    - checkbox "Add to Cart" [ref=e194]
+                    - generic [ref=e196]: Add to Cart
+                  - generic [ref=e198]:
+                    - button "Add to Wish List" [ref=e199] [cursor=pointer]:
+                      - text: 
+                      - generic [ref=e200] [cursor=pointer]: Add to Wish List
+                    - button "Add to Compare" [ref=e201] [cursor=pointer]:
+                      - text: 
+                      - generic [ref=e202] [cursor=pointer]: Add to Compare
+            - listitem [ref=e203]:
+              - generic [ref=e204]:
+                - link "Pursuit Lumaflex&trade; Tone Band" [ref=e205] [cursor=pointer]:
+                  - /url: https://magento2-demo.magebit.com/pursuit-lumaflex-trade-tone-band.html
+                  - img "Pursuit Lumaflex&trade; Tone Band" [ref=e208] [cursor=pointer]
+                - generic [ref=e209]:
+                  - strong [ref=e210]:
+                    - link "Pursuit Lumaflex™ Tone Band" [ref=e211] [cursor=pointer]:
+                      - /url: https://magento2-demo.magebit.com/pursuit-lumaflex-trade-tone-band.html
+                  - generic [ref=e215]: $16.00
+                  - generic [ref=e216]:
+                    - checkbox "Add to Cart" [ref=e217]
+                    - generic [ref=e219]: Add to Cart
+                  - generic [ref=e221]:
+                    - button "Add to Wish List" [ref=e222] [cursor=pointer]:
+                      - text: 
+                      - generic [ref=e223] [cursor=pointer]: Add to Wish List
+                    - button "Add to Compare" [ref=e224] [cursor=pointer]:
+                      - text: 
+                      - generic [ref=e225] [cursor=pointer]: Add to Compare
+            - listitem [ref=e226]:
+              - generic [ref=e227]:
+                - link "Image" [ref=e228] [cursor=pointer]:
+                  - /url: https://magento2-demo.magebit.com/dual-handle-cardio-ball.html
+                  - img "Image" [ref=e231] [cursor=pointer]
+                - generic [ref=e232]:
+                  - strong [ref=e233]:
+                    - link "Dual Handle Cardio Ball" [ref=e234] [cursor=pointer]:
+                      - /url: https://magento2-demo.magebit.com/dual-handle-cardio-ball.html
+                  - generic [ref=e238]: $12.00
+                  - generic [ref=e239]:
+                    - checkbox "Add to Cart" [ref=e240]
+                    - generic [ref=e242]: Add to Cart
+                  - generic [ref=e244]:
+                    - button "Add to Wish List" [ref=e245] [cursor=pointer]:
+                      - text: 
+                      - generic [ref=e246] [cursor=pointer]: Add to Wish List
+                    - button "Add to Compare" [ref=e247] [cursor=pointer]:
+                      - text: 
+                      - generic [ref=e248] [cursor=pointer]: Add to Compare
+      - generic [ref=e249]:
+        - heading "We found other products you might like!" [level=2] [ref=e251]
+        - list [ref=e254]:
+          - listitem [ref=e255]:
+            - generic [ref=e256]:
+              - link "Gwyn Endurance Tee" [ref=e257] [cursor=pointer]:
+                - /url: https://magento2-demo.magebit.com/gwyn-endurance-tee.html
+                - img "Gwyn Endurance Tee" [ref=e260] [cursor=pointer]
+              - generic [ref=e261]:
+                - strong [ref=e262]:
+                  - link "Gwyn Endurance Tee" [ref=e263] [cursor=pointer]:
+                    - /url: https://magento2-demo.magebit.com/gwyn-endurance-tee.html
+                - generic [ref=e266]:
+                  - generic [ref=e267]: As low as
+                  - generic [ref=e269]: $24.00
+          - listitem [ref=e270]:
+            - generic [ref=e271]:
+              - link "Minerva LumaTech&trade; V-Tee" [ref=e272] [cursor=pointer]:
+                - /url: https://magento2-demo.magebit.com/minerva-lumatech-trade-v-tee.html
+                - img "Minerva LumaTech&trade; V-Tee" [ref=e275] [cursor=pointer]
+              - generic [ref=e276]:
+                - strong [ref=e277]:
+                  - link "Minerva LumaTech™ V-Tee" [ref=e278] [cursor=pointer]:
+                    - /url: https://magento2-demo.magebit.com/minerva-lumatech-trade-v-tee.html
+                - generic [ref=e281]:
+                  - generic [ref=e282]: As low as
+                  - generic [ref=e284]: $32.00
+          - listitem [ref=e285]:
+            - generic [ref=e286]:
+              - link "Desiree Fitness Tee" [ref=e287] [cursor=pointer]:
+                - /url: https://magento2-demo.magebit.com/desiree-fitness-tee.html
+                - img "Desiree Fitness Tee" [ref=e290] [cursor=pointer]
+              - generic [ref=e291]:
+                - strong [ref=e292]:
+                  - link "Desiree Fitness Tee" [ref=e293] [cursor=pointer]:
+                    - /url: https://magento2-demo.magebit.com/desiree-fitness-tee.html
+                - generic [ref=e296]:
+                  - generic [ref=e297]: As low as
+                  - generic [ref=e299]: $24.00
+          - listitem [ref=e300]:
+            - generic [ref=e301]:
+              - link "Diva Gym Tee" [ref=e302] [cursor=pointer]:
+                - /url: https://magento2-demo.magebit.com/diva-gym-tee.html
+                - img "Diva Gym Tee" [ref=e305] [cursor=pointer]
+              - generic [ref=e306]:
+                - strong [ref=e307]:
+                  - link "Diva Gym Tee" [ref=e308] [cursor=pointer]:
+                    - /url: https://magento2-demo.magebit.com/diva-gym-tee.html
+                - generic [ref=e311]:
+                  - generic [ref=e312]: As low as
+                  - generic [ref=e314]: $32.00
+          - listitem [ref=e315]:
+            - generic [ref=e316]:
+              - link "Iris Workout Top" [ref=e317] [cursor=pointer]:
+                - /url: https://magento2-demo.magebit.com/iris-workout-top.html
+                - img "Iris Workout Top" [ref=e320] [cursor=pointer]
+              - generic [ref=e321]:
+                - strong [ref=e322]:
+                  - link "Iris Workout Top" [ref=e323] [cursor=pointer]:
+                    - /url: https://magento2-demo.magebit.com/iris-workout-top.html
+                - generic [ref=e326]:
+                  - generic [ref=e327]: As low as
+                  - generic [ref=e329]: $29.00
+          - listitem [ref=e330]:
+            - generic [ref=e331]:
+              - link "Juliana Short-Sleeve Tee" [ref=e332] [cursor=pointer]:
+                - /url: https://magento2-demo.magebit.com/juliana-short-sleeve-tee.html
+                - img "Juliana Short-Sleeve Tee" [ref=e335] [cursor=pointer]
+              - generic [ref=e336]:
+                - strong [ref=e337]:
+                  - link "Juliana Short-Sleeve Tee" [ref=e338] [cursor=pointer]:
+                    - /url: https://magento2-demo.magebit.com/juliana-short-sleeve-tee.html
+                - generic [ref=e341]:
+                  - generic [ref=e342]: As low as
+                  - generic [ref=e344]: $42.00
+          - listitem [ref=e345]:
+            - generic [ref=e346]:
+              - link "Karissa V-Neck Tee" [ref=e347] [cursor=pointer]:
+                - /url: https://magento2-demo.magebit.com/karissa-v-neck-tee.html
+                - img "Karissa V-Neck Tee" [ref=e350] [cursor=pointer]
+              - generic [ref=e351]:
+                - strong [ref=e352]:
+                  - link "Karissa V-Neck Tee" [ref=e353] [cursor=pointer]:
+                    - /url: https://magento2-demo.magebit.com/karissa-v-neck-tee.html
+                - generic [ref=e356]:
+                  - generic [ref=e357]: As low as
+                  - generic [ref=e359]: $32.00
+          - listitem [ref=e360]:
+            - generic [ref=e361]:
+              - link "Tiffany Fitness Tee" [ref=e362] [cursor=pointer]:
+                - /url: https://magento2-demo.magebit.com/tiffany-fitness-tee.html
+                - img "Tiffany Fitness Tee" [ref=e365] [cursor=pointer]
+              - generic [ref=e366]:
+                - strong [ref=e367]:
+                  - link "Tiffany Fitness Tee" [ref=e368] [cursor=pointer]:
+                    - /url: https://magento2-demo.magebit.com/tiffany-fitness-tee.html
+                - generic [ref=e371]:
+                  - generic [ref=e372]: As low as
+                  - generic [ref=e374]: $28.00
+  - contentinfo [ref=e375]:
+    - generic [ref=e376]:
+      - generic [ref=e379]:
+        - generic [ref=e381]:
+          - text: 
+          - generic [ref=e382]:
+            - generic [ref=e383]: "Sign Up for Our Newsletter:"
+            - textbox "Sign Up for Our Newsletter:" [ref=e384]
+        - button "Subscribe" [ref=e386] [cursor=pointer]:
+          - generic [ref=e387] [cursor=pointer]: Subscribe
+      - list [ref=e390]:
+        - listitem [ref=e391]:
+          - link "About us" [ref=e392] [cursor=pointer]:
+            - /url: https://magento2-demo.magebit.com/about-us/
+        - listitem [ref=e393]:
+          - link "Customer Service" [ref=e394] [cursor=pointer]:
+            - /url: https://magento2-demo.magebit.com/customer-service/
+      - list [ref=e395]:
+        - listitem [ref=e396]:
+          - link "Privacy and Cookie Policy" [ref=e397] [cursor=pointer]:
+            - /url: https://magento2-demo.magebit.com/privacy-policy-cookie-restriction-mode/
+        - listitem [ref=e398]:
+          - link "Search Terms" [ref=e399] [cursor=pointer]:
+            - /url: https://magento2-demo.magebit.com/search/term/popular/
+        - listitem [ref=e400]:
+          - link "Orders and Returns" [ref=e401] [cursor=pointer]:
+            - /url: https://magento2-demo.magebit.com/sales/guest/form/
+        - listitem [ref=e402]:
+          - link "Advanced Search" [ref=e403] [cursor=pointer]:
+            - /url: https://magento2-demo.magebit.com/catalogsearch/advanced/
+        - listitem [ref=e404]:
+          - link "Contact Us" [ref=e405] [cursor=pointer]:
+            - /url: https://magento2-demo.magebit.com/contact/
+  - generic [ref=e407]: Copyright © 2013-present Magento, Inc. All rights reserved.
+```

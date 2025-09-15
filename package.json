@@ -1,0 +1,16 @@
+{
+  "name": "playwright-magento-starter",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test --ui",
+    "codegen": "playwright codegen https://magento2-demo.magebit.com",
+    "report": "npx allure generate ./allure-results --clean && npx http-server ./allure-report -o -c-1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.47.2",
+    "allure-playwright": "^2.13.0"
+  }
+}

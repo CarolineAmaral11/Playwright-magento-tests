@@ -1,0 +1,257 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - paragraph [ref=e4]: This is a demo store to test your test automaiton scripts. No orders will be fulfilled. If you are facing any issue, email us at hello@softwaretestingboard.com.
+  - generic [ref=e5]:
+    - banner [ref=e6]:
+      - generic [ref=e8]:
+        - link "Skip to Content" [ref=e9] [cursor=pointer]:
+          - /url: "#contentarea"
+          - generic [ref=e10] [cursor=pointer]: Skip to Content
+        - list [ref=e11]:
+          - listitem [ref=e12]:
+            - link [ref=e14] [cursor=pointer]:
+              - /url: https://buymeacoffee.com/softwaretestingb
+          - listitem [ref=e15]:
+            - link "Sign In" [ref=e16] [cursor=pointer]:
+              - /url: https://magento.softwaretestingboard.com/customer/account/login/referer/aHR0cHM6Ly9tYWdlbnRvLnNvZnR3YXJldGVzdGluZ2JvYXJkLmNvbS9jaGVja291dC9jYXJ0L2luZGV4Lw%2C%2C/
+            - text: or
+          - listitem [ref=e17]:
+            - link "Create an Account" [ref=e18] [cursor=pointer]:
+              - /url: https://magento.softwaretestingboard.com/customer/account/create/
+      - generic [ref=e19]:
+        - text: 
+        - link "store logo" [ref=e20] [cursor=pointer]:
+          - /url: https://magento.softwaretestingboard.com/
+        - link " My Cart 2 2 items" [ref=e22] [cursor=pointer]:
+          - /url: https://magento.softwaretestingboard.com/checkout/cart/
+          - text: 
+          - generic [ref=e23] [cursor=pointer]: My Cart
+          - generic [ref=e24] [cursor=pointer]:
+            - generic [ref=e25] [cursor=pointer]: "2"
+            - generic [ref=e26] [cursor=pointer]:
+              - text: "2"
+              - generic [ref=e27] [cursor=pointer]: items
+        - generic [ref=e30]:
+          - generic [ref=e31]:
+            - generic [ref=e32]:
+              - text: 
+              - generic [ref=e33]: Search
+            - combobox " Search" [ref=e35]
+          - generic:
+            - button "Search" [disabled]:
+              - text: 
+              - generic: Search
+        - list:
+          - listitem: ()
+    - tablist [ref=e37]:
+      - tabpanel [ref=e38]:
+        - navigation [ref=e39]:
+          - menu [ref=e40]:
+            - menuitem "What's New" [ref=e41] [cursor=pointer]:
+              - generic [ref=e42] [cursor=pointer]: What's New
+            - menuitem " Women" [ref=e43] [cursor=pointer]:
+              - generic [ref=e44] [cursor=pointer]: 
+              - generic [ref=e45] [cursor=pointer]: Women
+            - text:  
+            - menuitem " Men" [ref=e46] [cursor=pointer]:
+              - generic [ref=e47] [cursor=pointer]: 
+              - generic [ref=e48] [cursor=pointer]: Men
+            - text:  
+            - menuitem " Gear" [ref=e49] [cursor=pointer]:
+              - generic [ref=e50] [cursor=pointer]: 
+              - generic [ref=e51] [cursor=pointer]: Gear
+            - menuitem " Training" [ref=e52] [cursor=pointer]:
+              - generic [ref=e53] [cursor=pointer]: 
+              - generic [ref=e54] [cursor=pointer]: Training
+            - menuitem "Sale" [ref=e55] [cursor=pointer]:
+              - generic [ref=e56] [cursor=pointer]: Sale
+    - main [ref=e57]:
+      - heading "Shopping Cart" [level=1] [ref=e59]:
+        - generic [ref=e60]: Shopping Cart
+      - generic [ref=e63]:
+        - generic [ref=e64]:
+          - strong [ref=e65]: Summary
+          - tablist [ref=e66]:
+            - tab "Estimate Shipping and Tax " [ref=e67] [cursor=pointer]:
+              - heading "Estimate Shipping and Tax" [level=2] [ref=e68] [cursor=pointer]
+              - text: 
+          - list [ref=e70]:
+            - listitem [ref=e71]:
+              - button "Proceed to Checkout" [ref=e72] [cursor=pointer]:
+                - generic [ref=e73] [cursor=pointer]: Proceed to Checkout
+            - listitem [ref=e74]:
+              - link "Check Out with Multiple Addresses" [ref=e75] [cursor=pointer]:
+                - /url: https://magento.softwaretestingboard.com/multishipping/checkout/
+                - generic [ref=e76] [cursor=pointer]: Check Out with Multiple Addresses
+        - generic [ref=e77]:
+          - table "Shopping Cart Items" [ref=e79]:
+            - caption [ref=e80]: Shopping Cart Items
+            - rowgroup [ref=e81]:
+              - row "Item Price Qty Subtotal" [ref=e82]:
+                - columnheader "Item" [ref=e83]:
+                  - generic [ref=e84]: Item
+                - columnheader "Price" [ref=e85]:
+                  - generic [ref=e86]: Price
+                - columnheader "Qty" [ref=e87]:
+                  - generic [ref=e88]: Qty
+                - columnheader "Subtotal" [ref=e89]:
+                  - generic [ref=e90]: Subtotal
+            - rowgroup [ref=e91]:
+              - 'row "Radiant Tee Radiant Tee Size: S Color: Purple $22.00 Qty 2 $44.00" [ref=e92]':
+                - 'cell "Radiant Tee Radiant Tee Size: S Color: Purple" [ref=e93]':
+                  - link "Radiant Tee" [ref=e94] [cursor=pointer]:
+                    - /url: https://magento.softwaretestingboard.com/radiant-tee.html
+                    - img "Radiant Tee" [ref=e97] [cursor=pointer]
+                  - generic [ref=e98]:
+                    - strong [ref=e99]:
+                      - link "Radiant Tee" [ref=e100] [cursor=pointer]:
+                        - /url: https://magento.softwaretestingboard.com/radiant-tee.html
+                    - generic [ref=e101]:
+                      - term [ref=e102]: "Size:"
+                      - definition [ref=e103]: S
+                      - term [ref=e104]: "Color:"
+                      - definition [ref=e105]: Purple
+                - cell "$22.00" [ref=e106]:
+                  - generic [ref=e109]: $22.00
+                - cell "Qty 2" [ref=e110]:
+                  - generic [ref=e113]:
+                    - generic [ref=e114]: Qty
+                    - spinbutton "Qty" [ref=e115]: "2"
+                - cell "$44.00" [ref=e116]:
+                  - generic [ref=e119]: $44.00
+              - row " Edit  Remove item" [ref=e120]:
+                - cell " Edit  Remove item" [ref=e121]:
+                  - generic [ref=e122]:
+                    - link " Edit" [ref=e123] [cursor=pointer]:
+                      - /url: https://magento.softwaretestingboard.com/checkout/cart/configure/id/908932/product_id/1556/
+                      - text: 
+                      - generic [ref=e124] [cursor=pointer]: Edit
+                    - link " Remove item" [ref=e125] [cursor=pointer]:
+                      - /url: "#"
+                      - text: 
+                      - generic [ref=e126] [cursor=pointer]: Remove item
+          - button "Update Shopping Cart" [ref=e128] [cursor=pointer]:
+            - generic [ref=e129] [cursor=pointer]: Update Shopping Cart
+        - tablist [ref=e131]:
+          - tab "Apply Discount Code " [ref=e132] [cursor=pointer]:
+            - heading "Apply Discount Code" [level=2] [ref=e133] [cursor=pointer]
+            - text: 
+        - generic [ref=e134]:
+          - heading "More Choices:" [level=2] [ref=e136]
+          - list [ref=e139]:
+            - listitem [ref=e140]:
+              - generic [ref=e141]:
+                - link "Affirm Water Bottle" [ref=e142] [cursor=pointer]:
+                  - /url: https://magento.softwaretestingboard.com/affirm-water-bottle.html
+                  - img "Affirm Water Bottle" [ref=e145] [cursor=pointer]
+                - generic [ref=e146]:
+                  - strong [ref=e147]:
+                    - link "Affirm Water Bottle" [ref=e148] [cursor=pointer]:
+                      - /url: https://magento.softwaretestingboard.com/affirm-water-bottle.html
+                  - generic [ref=e152]: $7.00
+                  - generic [ref=e153]:
+                    - generic [ref=e154]:
+                      - generic [ref=e156]: "Rating:"
+                      - generic "60%" [ref=e157]:
+                        - text: 
+                        - generic [ref=e158]:
+                          - text: 
+                          - generic [ref=e159]: 60%
+                    - link "1 Review" [ref=e161] [cursor=pointer]:
+                      - /url: https://magento.softwaretestingboard.com/affirm-water-bottle.html#reviews
+                      - text: "1"
+                      - generic [ref=e162] [cursor=pointer]: Review
+                  - generic [ref=e163]:
+                    - button "Add to Cart" [ref=e166] [cursor=pointer]:
+                      - generic [ref=e167] [cursor=pointer]: Add to Cart
+                    - generic [ref=e168]:
+                      - button "Add to Wish List" [ref=e169] [cursor=pointer]:
+                        - text: 
+                        - generic [ref=e170] [cursor=pointer]: Add to Wish List
+                      - button "Add to Compare" [ref=e171] [cursor=pointer]:
+                        - text: 
+                        - generic [ref=e172] [cursor=pointer]: Add to Compare
+            - listitem [ref=e173]:
+              - generic [ref=e174]:
+                - link "Dual Handle Cardio Ball" [ref=e175] [cursor=pointer]:
+                  - /url: https://magento.softwaretestingboard.com/dual-handle-cardio-ball.html
+                  - img "Dual Handle Cardio Ball" [ref=e178] [cursor=pointer]
+                - generic [ref=e179]:
+                  - strong [ref=e180]:
+                    - link "Dual Handle Cardio Ball" [ref=e181] [cursor=pointer]:
+                      - /url: https://magento.softwaretestingboard.com/dual-handle-cardio-ball.html
+                  - generic [ref=e185]: $12.00
+                  - generic [ref=e186]:
+                    - generic [ref=e187]:
+                      - generic [ref=e189]: "Rating:"
+                      - generic "100%" [ref=e190]:
+                        - text: 
+                        - generic [ref=e191]:
+                          - text: 
+                          - generic [ref=e192]: 100%
+                    - link "2 Reviews" [ref=e194] [cursor=pointer]:
+                      - /url: https://magento.softwaretestingboard.com/dual-handle-cardio-ball.html#reviews
+                      - text: "2"
+                      - generic [ref=e195] [cursor=pointer]: Reviews
+                  - generic [ref=e196]:
+                    - button "Add to Cart" [ref=e199] [cursor=pointer]:
+                      - generic [ref=e200] [cursor=pointer]: Add to Cart
+                    - generic [ref=e201]:
+                      - button "Add to Wish List" [ref=e202] [cursor=pointer]:
+                        - text: 
+                        - generic [ref=e203] [cursor=pointer]: Add to Wish List
+                      - button "Add to Compare" [ref=e204] [cursor=pointer]:
+                        - text: 
+                        - generic [ref=e205] [cursor=pointer]: Add to Compare
+            - listitem [ref=e206]:
+              - generic [ref=e207]:
+                - link "Sprite Foam Yoga Brick" [ref=e208] [cursor=pointer]:
+                  - /url: https://magento.softwaretestingboard.com/sprite-foam-yoga-brick.html
+                  - img "Sprite Foam Yoga Brick" [ref=e211] [cursor=pointer]
+                - generic [ref=e212]:
+                  - strong [ref=e213]:
+                    - link "Sprite Foam Yoga Brick" [ref=e214] [cursor=pointer]:
+                      - /url: https://magento.softwaretestingboard.com/sprite-foam-yoga-brick.html
+                  - generic [ref=e218]: $5.00
+                  - generic [ref=e219]:
+                    - button "Add to Cart" [ref=e222] [cursor=pointer]:
+                      - generic [ref=e223] [cursor=pointer]: Add to Cart
+                    - generic [ref=e224]:
+                      - button "Add to Wish List" [ref=e225] [cursor=pointer]:
+                        - text: 
+                        - generic [ref=e226] [cursor=pointer]: Add to Wish List
+                      - button "Add to Compare" [ref=e227] [cursor=pointer]:
+                        - text: 
+                        - generic [ref=e228] [cursor=pointer]: Add to Compare
+    - contentinfo [ref=e229]:
+      - generic [ref=e230]:
+        - list [ref=e233]:
+          - listitem [ref=e234]:
+            - link "Notes" [ref=e235] [cursor=pointer]:
+              - /url: https://softwaretestingboard.com/magento-store-notes/?utm_source=magento_store&utm_medium=banner&utm_campaign=notes_promo&utm_id=notes_promotion
+          - listitem [ref=e236]:
+            - link "Practice API Testing using Magento 2" [ref=e237] [cursor=pointer]:
+              - /url: https://softwaretestingboard.com/practice-api-testing-using-magento-2/?utm_source=magento_store&utm_medium=banner&utm_campaign=notes_promo&utm_id=API_Testing_Promo
+          - listitem [ref=e238]:
+            - link "Write for us" [ref=e239] [cursor=pointer]:
+              - /url: https://softwaretestingboard.com/write-for-us/?utm_source=magento_store&utm_medium=banner&utm_campaign=notes_promo&utm_id=write4us
+          - listitem [ref=e240]:
+            - link "Subscribe" [ref=e241] [cursor=pointer]:
+              - /url: https://softwaretestingboard.com/subscribe/?utm_source=magento_store&utm_medium=banner&utm_campaign=notes_promo&utm_id=email_subscribe
+        - list [ref=e242]:
+          - listitem [ref=e243]:
+            - link "Search Terms" [ref=e244] [cursor=pointer]:
+              - /url: https://magento.softwaretestingboard.com/search/term/popular/
+          - listitem [ref=e245]:
+            - link "Privacy and Cookie Policy" [ref=e246] [cursor=pointer]:
+              - /url: https://magento.softwaretestingboard.com/privacy-policy-cookie-restriction-mode/
+          - listitem [ref=e247]:
+            - link "Advanced Search" [ref=e248] [cursor=pointer]:
+              - /url: https://magento.softwaretestingboard.com/catalogsearch/advanced/
+          - listitem [ref=e249]:
+            - link "Orders and Returns" [ref=e250] [cursor=pointer]:
+              - /url: https://magento.softwaretestingboard.com/sales/guest/form/
+    - generic [ref=e252]: We know you have an assignment to complete. If this site is not functioning as expected, drop us an email. Copyright © 2013-present Magento, Inc. All rights reserved.
+```

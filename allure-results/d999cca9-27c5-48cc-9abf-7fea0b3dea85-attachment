@@ -1,0 +1,211 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic [ref=e5]:
+      - link "Skip to Content" [ref=e6] [cursor=pointer]:
+        - /url: "#contentarea"
+        - generic [ref=e7] [cursor=pointer]: Skip to Content
+      - list [ref=e8]:
+        - listitem
+        - listitem [ref=e9]:
+          - button "Change " [ref=e10] [cursor=pointer]:
+            - button "Change " [ref=e11] [cursor=pointer]:
+              - generic [ref=e12] [cursor=pointer]: Change
+              - text: 
+          - text: ()
+    - generic [ref=e13]:
+      - text: 
+      - link "store logo" [ref=e14] [cursor=pointer]:
+        - /url: https://magento2-demo.magebit.com/
+      - link " My Cart" [ref=e16] [cursor=pointer]:
+        - /url: https://magento2-demo.magebit.com/checkout/cart/
+        - text: 
+        - generic [ref=e17] [cursor=pointer]: My Cart
+      - generic [ref=e20]:
+        - generic [ref=e21]:
+          - generic [ref=e22]:
+            - text: 
+            - generic [ref=e23]: Search
+          - combobox " Search" [ref=e25]
+        - generic:
+          - button "Search" [disabled]:
+            - text: 
+            - generic: Search
+      - list:
+        - listitem: ()
+  - tablist [ref=e27]:
+    - tabpanel [ref=e28]:
+      - navigation [ref=e29]:
+        - menu [ref=e30]:
+          - menuitem "What's New" [ref=e31] [cursor=pointer]:
+            - generic [ref=e32] [cursor=pointer]: What's New
+          - menuitem " Women" [ref=e33] [cursor=pointer]:
+            - generic [ref=e34] [cursor=pointer]: 
+            - generic [ref=e35] [cursor=pointer]: Women
+          - text:  
+          - menuitem " Men" [ref=e36] [cursor=pointer]:
+            - generic [ref=e37] [cursor=pointer]: 
+            - generic [ref=e38] [cursor=pointer]: Men
+          - text:  
+          - menuitem " Gear" [ref=e39] [cursor=pointer]:
+            - generic [ref=e40] [cursor=pointer]: 
+            - generic [ref=e41] [cursor=pointer]: Gear
+          - menuitem " Training" [ref=e42] [cursor=pointer]:
+            - generic [ref=e43] [cursor=pointer]: 
+            - generic [ref=e44] [cursor=pointer]: Training
+          - menuitem "Sale" [ref=e45] [cursor=pointer]:
+            - generic [ref=e46] [cursor=pointer]: Sale
+          - menuitem "Gift Cards" [ref=e47] [cursor=pointer]:
+            - generic [ref=e48] [cursor=pointer]: Gift Cards
+          - menuitem "Test Category" [ref=e49] [cursor=pointer]:
+            - generic [ref=e50] [cursor=pointer]: Test Category
+    - text:  ()
+  - main [ref=e51]:
+    - generic:
+      - generic:
+        - alert
+        - alert
+    - generic [ref=e52]:
+      - generic [ref=e53]:
+        - heading "My Account" [level=1] [ref=e55]:
+          - generic [ref=e56]: My Account
+        - generic [ref=e57]:
+          - strong [ref=e59]: Account Information
+          - generic [ref=e60]:
+            - generic [ref=e61]:
+              - strong [ref=e62]:
+                - generic [ref=e63]: Contact Information
+              - paragraph [ref=e65]:
+                - text: Caroline Amaral
+                - text: carol.484axn@example.com
+              - generic [ref=e66]:
+                - link "Edit" [ref=e67] [cursor=pointer]:
+                  - /url: https://magento2-demo.magebit.com/customer/account/edit/
+                  - generic [ref=e68] [cursor=pointer]: Edit
+                - link "Change Password" [ref=e69] [cursor=pointer]:
+                  - /url: https://magento2-demo.magebit.com/customer/account/edit/changepass/1/
+            - generic [ref=e70]:
+              - strong [ref=e71]:
+                - generic [ref=e72]: Newsletters
+              - paragraph [ref=e74]: You aren't subscribed to our newsletter.
+              - link "Edit" [ref=e76] [cursor=pointer]:
+                - /url: https://magento2-demo.magebit.com/newsletter/manage/
+                - generic [ref=e77] [cursor=pointer]: Edit
+        - generic [ref=e78]:
+          - generic [ref=e79]:
+            - strong [ref=e80]: Address Book
+            - link "Manage Addresses" [ref=e81] [cursor=pointer]:
+              - /url: https://magento2-demo.magebit.com/customer/address/
+              - generic [ref=e82] [cursor=pointer]: Manage Addresses
+          - generic [ref=e83]:
+            - generic [ref=e84]:
+              - strong [ref=e85]:
+                - generic [ref=e86]: Default Billing Address
+              - generic [ref=e88]: You have not set a default billing address.
+              - link "Edit Address" [ref=e90] [cursor=pointer]:
+                - /url: https://magento2-demo.magebit.com/customer/address/edit/
+                - generic [ref=e91] [cursor=pointer]: Edit Address
+            - generic [ref=e92]:
+              - strong [ref=e93]:
+                - generic [ref=e94]: Default Shipping Address
+              - generic [ref=e96]: You have not set a default shipping address.
+              - link "Edit Address" [ref=e98] [cursor=pointer]:
+                - /url: https://magento2-demo.magebit.com/customer/address/edit/
+                - generic [ref=e99] [cursor=pointer]: Edit Address
+      - generic [ref=e101]:
+        - strong [ref=e103]: My Account
+        - list [ref=e105]:
+          - listitem [ref=e106]:
+            - strong [ref=e107]: My Account
+          - listitem [ref=e108]:
+            - link "My Orders" [ref=e109] [cursor=pointer]:
+              - /url: https://magento2-demo.magebit.com/sales/order/history/
+          - listitem [ref=e110]:
+            - link "Order by SKU" [ref=e111] [cursor=pointer]:
+              - /url: https://magento2-demo.magebit.com/customer_order/sku/
+          - listitem [ref=e112]:
+            - link "My Downloadable Products" [ref=e113] [cursor=pointer]:
+              - /url: https://magento2-demo.magebit.com/downloadable/customer/products/
+          - listitem [ref=e114]:
+            - link "My Wish List" [ref=e115] [cursor=pointer]:
+              - /url: https://magento2-demo.magebit.com/wishlist/
+          - listitem [ref=e116]
+          - listitem [ref=e118]:
+            - link "Address Book" [ref=e119] [cursor=pointer]:
+              - /url: https://magento2-demo.magebit.com/customer/address/
+          - listitem [ref=e120]:
+            - link "Account Information" [ref=e121] [cursor=pointer]:
+              - /url: https://magento2-demo.magebit.com/customer/account/edit/
+          - listitem [ref=e122]:
+            - link "Store Credit" [ref=e123] [cursor=pointer]:
+              - /url: https://magento2-demo.magebit.com/storecredit/info/
+          - listitem [ref=e124]:
+            - link "Stored Payment Methods" [ref=e125] [cursor=pointer]:
+              - /url: https://magento2-demo.magebit.com/vault/cards/listaction/
+          - listitem [ref=e126]:
+            - link "Gift Card" [ref=e127] [cursor=pointer]:
+              - /url: https://magento2-demo.magebit.com/giftcard/customer/
+          - listitem [ref=e128]
+          - listitem [ref=e130]:
+            - link "Reward Points" [ref=e131] [cursor=pointer]:
+              - /url: https://magento2-demo.magebit.com/reward/customer/info/
+          - listitem [ref=e132]:
+            - link "Gift Registry" [ref=e133] [cursor=pointer]:
+              - /url: https://magento2-demo.magebit.com/giftregistry/
+          - listitem [ref=e134]:
+            - link "My Product Reviews" [ref=e135] [cursor=pointer]:
+              - /url: https://magento2-demo.magebit.com/review/customer/
+          - listitem [ref=e136]:
+            - link "Newsletter Subscriptions" [ref=e137] [cursor=pointer]:
+              - /url: https://magento2-demo.magebit.com/newsletter/manage/
+          - listitem [ref=e138]:
+            - link "My Invitations" [ref=e139] [cursor=pointer]:
+              - /url: https://magento2-demo.magebit.com/invitation/
+      - generic [ref=e140]:
+        - generic [ref=e141]:
+          - generic [ref=e142]:
+            - heading "Compare Products" [level=2] [ref=e143]
+            - text: ()
+          - text: 
+          - generic [ref=e144]: You have no items to compare.
+        - generic [ref=e145]:
+          - generic [ref=e146]:
+            - heading "My Wish Lists" [level=2] [ref=e147]
+            - generic [ref=e148]: ()
+          - generic [ref=e149]:
+            - text: 
+            - generic [ref=e150]: You have no items in your wish list.
+  - contentinfo [ref=e151]:
+    - generic [ref=e152]:
+      - generic [ref=e155]:
+        - generic [ref=e157]:
+          - text: 
+          - generic [ref=e158]:
+            - generic [ref=e159]: "Sign Up for Our Newsletter:"
+            - textbox "Sign Up for Our Newsletter:" [ref=e160]
+        - button "Subscribe" [ref=e162] [cursor=pointer]:
+          - generic [ref=e163] [cursor=pointer]: Subscribe
+      - list [ref=e166]:
+        - listitem [ref=e167]:
+          - link "About us" [ref=e168] [cursor=pointer]:
+            - /url: https://magento2-demo.magebit.com/about-us/
+        - listitem [ref=e169]:
+          - link "Customer Service" [ref=e170] [cursor=pointer]:
+            - /url: https://magento2-demo.magebit.com/customer-service/
+      - list [ref=e171]:
+        - listitem [ref=e172]:
+          - link "Privacy and Cookie Policy" [ref=e173] [cursor=pointer]:
+            - /url: https://magento2-demo.magebit.com/privacy-policy-cookie-restriction-mode/
+        - listitem [ref=e174]:
+          - link "Search Terms" [ref=e175] [cursor=pointer]:
+            - /url: https://magento2-demo.magebit.com/search/term/popular/
+        - listitem [ref=e176]:
+          - link "Advanced Search" [ref=e177] [cursor=pointer]:
+            - /url: https://magento2-demo.magebit.com/catalogsearch/advanced/
+        - listitem [ref=e178]:
+          - link "Contact Us" [ref=e179] [cursor=pointer]:
+            - /url: https://magento2-demo.magebit.com/contact/
+  - generic [ref=e181]: Copyright © 2013-present Magento, Inc. All rights reserved.
+```
